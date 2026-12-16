@@ -3,7 +3,7 @@
   "artist": "Josii Yakecan",
   "capoInfo": "",
   "capo": 4,
-  "chordDisplayMode": "akkord",
+  "chordDisplayMode": "piano",
   "showGuitarLine": false,
   "layout": "single",
   "links": [],
@@ -58,7 +58,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     },
@@ -102,7 +103,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_69_q5198",
@@ -139,7 +141,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_1_guq9l",
@@ -147,7 +150,8 @@
           "text": "",
           "bold": false,
           "repeat": "",
-          "chords": []
+          "chords": [],
+          "formats": []
         }
       ]
     },
@@ -191,7 +195,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     },
@@ -235,7 +240,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_86_odtkk",
@@ -272,7 +278,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_2_mvfpl",
@@ -280,7 +287,8 @@
           "text": "",
           "bold": false,
           "repeat": "",
-          "chords": []
+          "chords": [],
+          "formats": []
         }
       ]
     },
@@ -324,7 +332,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     },
@@ -368,7 +377,8 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_103_vthwo",
@@ -405,16 +415,20 @@
               "pianoNotes": "HDG",
               "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     }
   ],
   "transposeOffset": 0,
   "lineGap": 0,
-  "textSize": 24,
-  "chordSize": 20,
+  "textSize": 28,
+  "chordSize": 26,
   "notation": "sharp-de",
   "pianoStack": false,
-  "showSecondaryChords": true
+  "showSecondaryChords": true,
+  "showPianoNotes": true,
+  "showChordLegend": true,
+  "qrCodes": []
 }
