@@ -269,7 +269,7 @@
   ],
   "textSize": 32,
   "chordSize": 32,
-  "lineGap": 0.4,
+  "lineGap": 0.6,
   "showPianoNotes": true,
   "transposeOffset": 0,
   "showCapoInfo": true,
