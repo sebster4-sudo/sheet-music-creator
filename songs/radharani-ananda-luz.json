@@ -1,0 +1,166 @@
+{
+  "title": "Radharani",
+  "artist": "Ananda Luz",
+  "capoInfo": "Gitarre – Capo 2: G – D – Am – C (– D)",
+  "capo": 2,
+  "showCapoInfo": true,
+  "showChordLegend": false,
+  "chordDisplayMode": "piano",
+  "showGuitarLine": false,
+  "layout": "two-column",
+  "showPianoNotes": true,
+  "lineGap": 0.5,
+  "textSize": 30,
+  "chordSize": 30,
+  "links": [
+    { "id": "lnk1", "label": "Video", "url": "#" },
+    { "id": "lnk2", "label": "Video", "url": "#" }
+  ],
+  "description": "Wir besingen Radha und Krishna – die verkörperte Liebe und das Göttliche selbst. „Sieg für Königin Radha" / „Alle Ehre der Göttin Radha". Vrindavaneshwari: Königin von Vrindavan – jenem inneren Ort, an dem alles voller Freude und Hingabe ist. Der Gesang wird genutzt, um das Herz zu öffnen, göttliche Liebe zu spüren und Frieden zu finden.",
+  "image": null,
+  "qrCodes": [{ "label": "Melodie:", "url": "https://drive.google.com/file/d/1b2uH2QcBYDXLWAyrcRNCzEsarvXqLjcU/view?usp=sharing" }],
+  "sections": [
+    {
+      "id": "id_205_0lh9e", "label": "1", "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_201_xp1sw", "type": "lyric", "text": "Radharani - Maharani", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_199_s389w", "position": 0, "name": "A", "pianoNotes": "AC#E", "inversion": 0 },
+            { "id": "id_200_jiiy4", "position": 12, "name": "E", "pianoNotes": "HEG#", "inversion": 2 }
+          ],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 12, "end": 14, "bold": true, "italic": false },
+            { "start": 16, "end": 18, "bold": true, "italic": false }
+          ]
+        },
+        {
+          "id": "id_204_894mo", "type": "lyric", "text": "Radharani -   Vrindavaneshwari", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_202_3797s", "position": 0, "name": "Hm", "pianoNotes": "HDF#", "inversion": 0 },
+            { "id": "id_203_wdi4e", "position": 12, "name": "D", "pianoNotes": "ADF#", "inversion": 2 }
+          ],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 5, "end": 7, "bold": true, "italic": false },
+            { "start": 14, "end": 18, "bold": true, "italic": false },
+            { "start": 22, "end": 26, "bold": true, "italic": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id_215_7x00v", "label": "2", "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_207_zbijl", "type": "lyric", "text": "Radhe Radhe Radhe Govinda", "repeat": "", "bold": false,
+          "chords": [{ "id": "id_206_3fdu9", "position": 0, "name": "A", "pianoNotes": "AC#E", "inversion": 0 }],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 6, "end": 8, "bold": true, "italic": false },
+            { "start": 12, "end": 14, "bold": true, "italic": false },
+            { "start": 20, "end": 23, "bold": true, "italic": false }
+          ]
+        },
+        {
+          "id": "id_209_bmsv7", "type": "lyric", "text": "Radhe Radhe Radhe Shyam", "repeat": "", "bold": false,
+          "chords": [{ "id": "id_208_a38ji", "position": 0, "name": "E", "pianoNotes": "HEG#", "inversion": 2 }],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 6, "end": 8, "bold": true, "italic": false },
+            { "start": 12, "end": 14, "bold": true, "italic": false }
+          ]
+        },
+        {
+          "id": "id_211_a4pad", "type": "lyric", "text": "Radhe Radhe Radhe Govinda", "repeat": "", "bold": false,
+          "chords": [{ "id": "id_210_u66e1", "position": 0, "name": "Hm", "pianoNotes": "HDF#", "inversion": 0 }],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 6, "end": 8, "bold": true, "italic": false },
+            { "start": 12, "end": 14, "bold": true, "italic": false },
+            { "start": 20, "end": 23, "bold": true, "italic": false }
+          ]
+        },
+        {
+          "id": "id_214_zmlbv", "type": "lyric", "text": "   Govinda       Govinda", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_212_8n3th", "position": 0, "name": "D", "pianoNotes": "ADF#", "inversion": 2 },
+            { "id": "id_213_asx0e", "position": 15, "name": "E", "pianoNotes": "HEG#", "inversion": 2 }
+          ],
+          "formats": [
+            { "start": 5, "end": 8, "bold": true, "italic": false },
+            { "start": 19, "end": 22, "bold": true, "italic": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id_222_69yik", "label": "3", "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_218_ia0ld", "type": "lyric", "text": "Radharani Ki Jay  Maharani Ki Jay", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_216_deqro", "position": 14, "name": "A", "pianoNotes": "AC#E", "inversion": 0 },
+            { "id": "id_217_p4djl", "position": 31, "name": "E", "pianoNotes": "HEG#", "inversion": 2 }
+          ],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 13, "end": 16, "bold": true, "italic": false },
+            { "start": 30, "end": 33, "bold": true, "italic": false }
+          ]
+        },
+        {
+          "id": "id_221_hi54m", "type": "lyric", "text": "Radharani       Vrindavaneshwari", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_219_nuwqe", "position": 0, "name": "Hm", "pianoNotes": "HDF#", "inversion": 0 },
+            { "id": "id_220_jg54d", "position": 14, "name": "D", "pianoNotes": "ADF#", "inversion": 2 }
+          ],
+          "formats": [
+            { "start": 0, "end": 3, "bold": true, "italic": false },
+            { "start": 16, "end": 20, "bold": true, "italic": false },
+            { "start": 24, "end": 28, "bold": true, "italic": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id_231_4v3w9", "label": "4", "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_224_2hfrx", "type": "lyric", "text": "Jay Shri Radhe - Resp.", "repeat": "", "bold": false,
+          "chords": [{ "id": "id_223_uymwl", "position": 9, "name": "A", "pianoNotes": "AC#E", "inversion": 0 }],
+          "formats": [
+            { "start": 9, "end": 11, "bold": true, "italic": false },
+            { "start": 14, "end": 22, "bold": false, "italic": true }
+          ]
+        },
+        {
+          "id": "id_226_1qlsp", "type": "lyric", "text": "Radhe Govinda - Resp.", "repeat": "", "bold": false,
+          "chords": [{ "id": "id_225_5ehh7", "position": 9, "name": "E", "pianoNotes": "HEG#", "inversion": 2 }],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 8, "end": 11, "bold": true, "italic": false },
+            { "start": 14, "end": 21, "bold": false, "italic": true }
+          ]
+        },
+        {
+          "id": "id_228_96y8e", "type": "lyric", "text": "Radhe Shyam - Resp.", "repeat": "", "bold": false,
+          "chords": [{ "id": "id_227_abgn0", "position": 8, "name": "Hm", "pianoNotes": "HDF#", "inversion": 0 }],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 12, "end": 19, "bold": false, "italic": true }
+          ]
+        },
+        {
+          "id": "id_230_bpbjn", "type": "lyric", "text": "Radhe Shyam - Resp.", "repeat": "", "bold": false,
+          "chords": [{ "id": "id_229_ucpbn", "position": 8, "name": "D", "pianoNotes": "ADF#", "inversion": 2 }],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 12, "end": 19, "bold": false, "italic": true }
+          ]
+        }
+      ]
+    }
+  ]
+}
