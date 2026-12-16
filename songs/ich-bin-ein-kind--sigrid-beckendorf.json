@@ -52,7 +52,7 @@
               "id": "id_22_r0kh0",
               "position": 12,
               "name": "Am",
-              "pianoNotes": "ACE",
+              "pianoNotes": "CEA",
               "inversion": 1
             },
             {
@@ -66,7 +66,7 @@
               "id": "id_24_4p9wy",
               "position": 57,
               "name": "F",
-              "pianoNotes": "FAC",
+              "pianoNotes": "CFA",
               "inversion": 2
             }
           ],
@@ -83,7 +83,7 @@
               "id": "id_26_yf000",
               "position": 12,
               "name": "Am",
-              "pianoNotes": "ACE",
+              "pianoNotes": "CEA",
               "inversion": 1
             },
             {
@@ -97,7 +97,7 @@
               "id": "id_28_0nct9",
               "position": 59,
               "name": "F",
-              "pianoNotes": "FAC",
+              "pianoNotes": "CFA",
               "inversion": 2
             }
           ],
@@ -114,7 +114,7 @@
               "id": "id_30_ff5yx",
               "position": 12,
               "name": "Am",
-              "pianoNotes": "ACE",
+              "pianoNotes": "CEA",
               "inversion": 1
             },
             {
@@ -128,7 +128,7 @@
               "id": "id_32_6eitz",
               "position": 62,
               "name": "F",
-              "pianoNotes": "FAC",
+              "pianoNotes": "CFA",
               "inversion": 2
             }
           ],
@@ -145,42 +145,42 @@
               "id": "id_34_bmwxy",
               "position": 4,
               "name": "Am",
-              "pianoNotes": "ACE",
+              "pianoNotes": "CEA",
               "inversion": 1
             },
             {
               "id": "id_35_mkkp2",
               "position": 19,
               "name": "G",
-              "pianoNotes": "GHD",
+              "pianoNotes": "DGH",
               "inversion": 2
             },
             {
               "id": "id_36_g7qy1",
               "position": 34,
               "name": "F",
-              "pianoNotes": "FAC",
+              "pianoNotes": "CFA",
               "inversion": 2
             },
             {
               "id": "id_37_e8cnj",
               "position": 55,
               "name": "Am",
-              "pianoNotes": "ACE",
+              "pianoNotes": "CEA",
               "inversion": 1
             },
             {
               "id": "id_38_o83qb",
               "position": 69,
               "name": "G",
-              "pianoNotes": "GHD",
+              "pianoNotes": "DGH",
               "inversion": 2
             },
             {
               "id": "id_39_zdp8f",
               "position": 84,
               "name": "F",
-              "pianoNotes": "FAC",
+              "pianoNotes": "CFA",
               "inversion": 2
             }
           ],
