@@ -1,1 +1,74 @@
-
+{
+  "title": "Hare Hare Shiva Shambo",
+  "artist": "Wanda Badwal",
+  "capoInfo": "",
+  "showCapoInfo": false,
+  "showChordLegend": false,
+  "chordDisplayMode": "piano",
+  "showGuitarLine": false,
+  "layout": "single",
+  "links": [{ "id": "lnk1", "label": "Aufnahme", "url": "#" }],
+  "description": "Hare: Form der Anrufung von Hari, also Vishnu. „Oh Gott, der du mich voller Liebe anziehst.\"",
+  "image": null,
+  "showPianoNotes": false,
+  "pianoStack": false,
+  "textSize": 36,
+  "chordSize": 36,
+  "capo": 0,
+  "qrCodes": [{ "label": "Aufnahme:", "url": "https://drive.google.com/file/d/1jqjYdCoBMbh22D7w6fkUF4OnZyhCEyL1/view?usp=sharing" }],
+  "sections": [
+    {
+      "id": "id_350_21dz7", "label": "", "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_346_vli7j", "type": "lyric", "text": "Hare Hare Shiva Shambo", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_344_23lj4", "position": 0, "name": "A", "pianoNotes": "AC#E", "inversion": 0 },
+            { "id": "id_345_3uvem", "position": 21, "name": "D", "pianoNotes": "DF#A", "inversion": 2 }
+          ],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 5, "end": 7, "bold": true, "italic": false },
+            { "start": 10, "end": 13, "bold": true, "italic": false },
+            { "start": 20, "end": 22, "bold": true, "italic": false }
+          ]
+        },
+        {
+          "id": "id_349_3kfas", "type": "lyric", "text": "Hare Hare Shiva Shambo (ohoho)", "repeat": "2x", "bold": false,
+          "chords": [
+            { "id": "id_347_w6sa2", "position": 0, "name": "A", "pianoNotes": "AC#E", "inversion": 0 },
+            { "id": "id_348_530av", "position": 21, "name": "D", "pianoNotes": "DF#A", "inversion": 2 }
+          ],
+          "formats": [
+            { "start": 0, "end": 2, "bold": true, "italic": false },
+            { "start": 5, "end": 7, "bold": true, "italic": false },
+            { "start": 10, "end": 13, "bold": true, "italic": false },
+            { "start": 20, "end": 22, "bold": true, "italic": false },
+            { "start": 23, "end": 30, "bold": false, "italic": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id_357_kpbv1", "label": "", "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_353_5445z", "type": "lyric", "text": "Om     Namaha", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_351_rzqos", "position": 0, "name": "Hm", "pianoNotes": "HDF#", "inversion": 0 },
+            { "id": "id_352_57aan", "position": 10, "name": "D", "pianoNotes": "DF#A", "inversion": 2 }
+          ],
+          "formats": [{ "start": 9, "end": 11, "bold": true, "italic": false }]
+        },
+        {
+          "id": "id_356_ra49q", "type": "lyric", "text": "Om     Namaha", "repeat": "", "bold": false,
+          "chords": [
+            { "id": "id_354_cbzad", "position": 0, "name": "Hm", "pianoNotes": "HDF#", "inversion": 0 },
+            { "id": "id_355_x2wbb", "position": 10, "name": "D", "pianoNotes": "DF#A", "inversion": 2 }
+          ],
+          "formats": [{ "start": 9, "end": 11, "bold": true, "italic": false }]
+        }
+      ]
+    }
+  ]
+}
