@@ -26,7 +26,7 @@
     "offsetY": 5,
     "offsetX": 27
   },
-  "showPianoNotes": false,
+  "showPianoNotes": true,
   "pianoStack": false,
   "textSize": 36,
   "chordSize": 36,
