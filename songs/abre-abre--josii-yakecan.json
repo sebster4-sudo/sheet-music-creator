@@ -429,6 +429,6 @@
   "pianoStack": false,
   "showSecondaryChords": true,
   "showPianoNotes": true,
-  "showChordLegend": true,
+  "showChordLegend": false,
   "qrCodes": []
 }
