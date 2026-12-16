@@ -19,164 +19,181 @@
   },
   "sections": [
     {
-      "id": "id_13_sx6nt",
+      "id": "id_41_olk41",
       "label": "",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_4_ce98z",
+          "id": "id_42_ohb3f",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        },
+        {
+          "id": "id_43_112xp",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        },
+        {
+          "id": "id_25_sytpo",
           "type": "lyric",
-          "text": "Ich bin ein __Kind__ von Sonne, Mond und __Ste-__(er)-   __nen__.",
+          "text": "Ich bin ein Kind von Sonne, Mond und Ste-(er)-   nen.",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_3_kmlge",
+              "id": "id_22_r0kh0",
               "position": 12,
               "name": "Am",
-              "pianoNotes": "CEA",
+              "pianoNotes": "ACE",
               "inversion": 1
             },
             {
-              "id": "id_1_dm16c",
+              "id": "id_23_9b1si",
               "position": 41,
               "name": "Dm",
               "pianoNotes": "DFA",
-              "guitarName": "",
               "inversion": 0
             },
             {
-              "id": "id_2_uu8ec",
+              "id": "id_24_4p9wy",
               "position": 57,
               "name": "F",
-              "pianoNotes": "CFA",
-              "guitarName": "",
+              "pianoNotes": "FAC",
               "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         },
         {
-          "id": "id_9_ui04w",
+          "id": "id_29_npiap",
           "type": "lyric",
-          "text": "Ich bin ein __Kind__ des Himmels und der __Er__-(-er)      __de__.",
+          "text": "Ich bin ein Kind des Himmels und der Er-(-er)      de.",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_8_y78xv",
+              "id": "id_26_yf000",
               "position": 12,
               "name": "Am",
-              "pianoNotes": "CEA",
+              "pianoNotes": "ACE",
               "inversion": 1
             },
             {
-              "id": "id_3_s8o8t",
+              "id": "id_27_ha04d",
               "position": 41,
               "name": "Dm",
               "pianoNotes": "DFA",
-              "guitarName": "",
               "inversion": 0
             },
             {
-              "id": "id_4_crwcz",
+              "id": "id_28_0nct9",
               "position": 59,
               "name": "F",
-              "pianoNotes": "CFA",
-              "guitarName": "",
+              "pianoNotes": "FAC",
               "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         },
         {
-          "id": "id_15_azyx7",
+          "id": "id_33_jqclk",
           "type": "lyric",
-          "text": "Ich bin ein __Kind__ des Lichtes und der __Lie__-(-ie)        __be__.",
+          "text": "Ich bin ein Kind des Lichtes und der Lie-(-ie)        be.",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_14_kwgze",
+              "id": "id_30_ff5yx",
               "position": 12,
               "name": "Am",
-              "pianoNotes": "CEA",
+              "pianoNotes": "ACE",
               "inversion": 1
             },
             {
-              "id": "id_5_6rcu9",
+              "id": "id_31_xsrbf",
               "position": 41,
               "name": "Dm",
               "pianoNotes": "DFA",
-              "guitarName": "",
               "inversion": 0
             },
             {
-              "id": "id_6_9ia65",
+              "id": "id_32_6eitz",
               "position": 62,
               "name": "F",
-              "pianoNotes": "CFA",
-              "guitarName": "",
+              "pianoNotes": "FAC",
               "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         },
         {
-          "id": "id_23_aak9a",
+          "id": "id_40_ksgo0",
           "type": "lyric",
-          "text": "Ich __wer__de, ich __wer__de, ich __we__(-e-e)rde, ich __we__rde    __was__  ich   __bin__.",
+          "text": "Ich werde, ich werde, ich we(-e-e)rde, ich werde    was  ich   bin.",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_20_87fjh",
+              "id": "id_34_bmwxy",
               "position": 4,
               "name": "Am",
-              "pianoNotes": "CEA",
+              "pianoNotes": "ACE",
               "inversion": 1
             },
             {
-              "id": "id_21_997ja",
+              "id": "id_35_mkkp2",
               "position": 19,
               "name": "G",
-              "pianoNotes": "DGH",
+              "pianoNotes": "GHD",
               "inversion": 2
             },
             {
-              "id": "id_22_6vk9v",
+              "id": "id_36_g7qy1",
               "position": 34,
               "name": "F",
-              "pianoNotes": "CFA",
+              "pianoNotes": "FAC",
               "inversion": 2
             },
             {
-              "id": "id_7_egiog",
+              "id": "id_37_e8cnj",
               "position": 55,
               "name": "Am",
-              "pianoNotes": "CEA",
-              "guitarName": "",
+              "pianoNotes": "ACE",
               "inversion": 1
             },
             {
-              "id": "id_8_apffm",
+              "id": "id_38_o83qb",
               "position": 69,
               "name": "G",
-              "pianoNotes": "DGH",
-              "guitarName": "",
+              "pianoNotes": "GHD",
               "inversion": 2
             },
             {
-              "id": "id_9_ve55c",
+              "id": "id_39_zdp8f",
               "position": 84,
               "name": "F",
-              "pianoNotes": "CFA",
-              "guitarName": "",
+              "pianoNotes": "FAC",
               "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     }
   ],
   "chordSize": 32,
   "textSize": 36,
-  "lineGap": 2.5
+  "lineGap": 2.5,
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "qrCodes": [],
+  "showCapoInfo": false
 }
