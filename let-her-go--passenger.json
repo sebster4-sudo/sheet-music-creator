@@ -1,0 +1,125 @@
+{
+  "title": "Let Her Go",
+  "artist": "Passenger",
+  "capoInfo": "",
+  "capo": 0,
+  "showCapoInfo": false,
+  "showChordLegend": false,
+  "chordDisplayMode": "piano",
+  "showPianoNotes": true,
+  "showGuitarLine": false,
+  "layout": "two-column",
+  "links": [],
+  "description": "",
+  "image": null,
+  "chordSize": 20,
+  "textSize": 18,
+  "lineGap": 0,
+  "transposeOffset": 0,
+  "qrCodes": [{ "label": "Melodie:", "url": "https://www.youtube.com/watch?v=RBumgq5yVrA" }],
+  "sections": [
+    { "id": "id_335_a582f", "label": "Intro", "pageBreakBefore": false,
+      "lines": [{ "id": "id_334_q52w1", "type": "lyric", "text": "", "repeat": "", "bold": false, "formats": [],
+        "chords": [
+          { "id": "id_327_4cies", "position": 0,  "name": "A",   "pianoNotes": "AC#E",  "inversion": 1 },
+          { "id": "id_328_vj0ge", "position": 7,  "name": "G",   "pianoNotes": "GHD",   "inversion": 2 },
+          { "id": "id_329_xfag5", "position": 14, "name": "A",   "pianoNotes": "AC#E",  "inversion": 1 },
+          { "id": "id_330_ocjms", "position": 20, "name": "Hm",  "pianoNotes": "HDF#",  "inversion": 1 },
+          { "id": "id_331_q7muj", "position": 28, "name": "A",   "pianoNotes": "AC#E",  "inversion": 1 },
+          { "id": "id_332_om5kn", "position": 35, "name": "G",   "pianoNotes": "GHD",   "inversion": 2 },
+          { "id": "id_333_0i5ge", "position": 41, "name": "A",   "pianoNotes": "AC#E",  "inversion": 1 }
+        ] }] },
+    { "id": "id_357_gpz9o", "label": "Chorus", "pageBreakBefore": false,
+      "lines": [
+        { "id": "id_338_1yrcm", "type": "lyric", "text": "Well, you only need the light when it's burning low", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_336_rupve", "position": 24, "name": "G", "pianoNotes": "GHD",  "inversion": 2 }, { "id": "id_337_cdwy9", "position": 56, "name": "D", "pianoNotes": "DF#A", "inversion": 0 }] },
+        { "id": "id_341_cqd28", "type": "lyric", "text": "Only miss the sun when it starts to snow", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_339_a3onj", "position": 14, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }, { "id": "id_340_91e30", "position": 42, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }] },
+        { "id": "id_345_u94cj", "type": "lyric", "text": "Only know you love her when you let her go", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_342_i52a4", "position": 14, "name": "G", "pianoNotes": "GHD",  "inversion": 2 }, { "id": "id_343_y4sg9", "position": 47, "name": "D", "pianoNotes": "DF#A", "inversion": 0 }, { "id": "id_344_3mb4o", "position": 57, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] },
+        { "id": "id_348_awfme", "type": "lyric", "text": "Only know you've been high when you're feeling low", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_346_tlzh2", "position": 22, "name": "G", "pianoNotes": "GHD",  "inversion": 2 }, { "id": "id_347_m42hj", "position": 55, "name": "D", "pianoNotes": "DF#A", "inversion": 0 }] },
+        { "id": "id_351_ybjn0", "type": "lyric", "text": "Only hate the road when you're missin' home", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_349_6djw6", "position": 14, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }, { "id": "id_350_eq0fb", "position": 45, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }] },
+        { "id": "id_355_b40kq", "type": "lyric", "text": "Only know you love her when you let her go", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_352_jqclh", "position": 14, "name": "G", "pianoNotes": "GHD",  "inversion": 2 }, { "id": "id_353_osxaf", "position": 46, "name": "D", "pianoNotes": "DF#A", "inversion": 0 }, { "id": "id_354_xnbdr", "position": 57, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] },
+        { "id": "id_356_39r6r", "type": "lyric", "text": "And you let her go", "repeat": "", "bold": false, "formats": [], "chords": [] }
+      ] },
+    { "id": "id_367_t1rim", "label": "Instrumental", "pageBreakBefore": false,
+      "lines": [
+        { "id": "id_362_qpyzp", "type": "lyric", "text": "", "repeat": "", "bold": false, "formats": [],
+          "chords": [
+            { "id": "id_358_67ahu", "position": 0,  "name": "Hm",  "pianoNotes": "HDF#",  "inversion": 1 },
+            { "id": "id_359_gzguy", "position": 10, "name": "G",   "pianoNotes": "GHD",   "inversion": 2 },
+            { "id": "id_360_2rr77", "position": 19, "name": "A",   "pianoNotes": "AC#E",  "inversion": 1 },
+            { "id": "id_361_px0v7", "position": 29, "name": "F#m", "pianoNotes": "F#AC#", "inversion": 2 }
+          ] },
+        { "id": "id_366_xnjv9", "type": "lyric", "text": "", "repeat": "", "bold": false, "formats": [],
+          "chords": [
+            { "id": "id_363_3hajd", "position": 0,  "name": "Hm", "pianoNotes": "HDF#",  "inversion": 1 },
+            { "id": "id_364_fk93k", "position": 10, "name": "G",  "pianoNotes": "GHD",   "inversion": 2 },
+            { "id": "id_365_gp9u1", "position": 19, "name": "A",  "pianoNotes": "AC#E",  "inversion": 1 }
+          ] }
+      ] },
+    { "id": "id_388_nxrl8", "label": "Verse 1", "pageBreakBefore": false,
+      "lines": [
+        { "id": "id_370_3yu61", "type": "lyric", "text": "Staring at the bottom of your glass", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_368_crhe6", "position": 0,  "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }, { "id": "id_369_e6ifw", "position": 36, "name": "G", "pianoNotes": "GHD", "inversion": 2 }] },
+        { "id": "id_373_4zmeb", "type": "lyric", "text": "Hoping one day you'll make a dream last", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_371_5xlin", "position": 7,  "name": "A", "pianoNotes": "AC#E", "inversion": 1 }, { "id": "id_372_5ykbl", "position": 39, "name": "F#m", "pianoNotes": "F#AC#", "inversion": 2 }] },
+        { "id": "id_377_48kkd", "type": "lyric", "text": "But dreams come slow and they go so fast", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_374_wdbch", "position": 16, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }, { "id": "id_375_ktpo5", "position": 39, "name": "G", "pianoNotes": "GHD", "inversion": 2 }, { "id": "id_376_9gzsa", "position": 50, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] },
+        { "id": "id_380_arlrw", "type": "lyric", "text": "You see her when you close your eyes", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_378_2axfy", "position": 4,  "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }, { "id": "id_379_zin3m", "position": 38, "name": "G", "pianoNotes": "GHD", "inversion": 2 }] },
+        { "id": "id_383_yxikt", "type": "lyric", "text": "Maybe one day you'll understand why", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_381_9nauq", "position": 6,  "name": "A", "pianoNotes": "AC#E", "inversion": 1 }, { "id": "id_382_5yvrk", "position": 38, "name": "F#m", "pianoNotes": "F#AC#", "inversion": 2 }] },
+        { "id": "id_387_zsmwv", "type": "lyric", "text": "Everything you touch surely dies", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_384_d19bx", "position": 15, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }, { "id": "id_385_7o08b", "position": 34, "name": "G", "pianoNotes": "GHD", "inversion": 2 }, { "id": "id_386_uz6xs", "position": 45, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] }
+      ] },
+    { "id": "id_389_vpt0a", "label": "Chorus (ohne letzte Zeile)", "pageBreakBefore": false, "lines": [] },
+    { "id": "id_411_0ilf9", "label": "Verse 2", "pageBreakBefore": false,
+      "lines": [
+        { "id": "id_392_gbr1e", "type": "lyric", "text": "Staring at the ceiling in the dark", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_390_fr06d", "position": 0,  "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }, { "id": "id_391_a2bd8", "position": 36, "name": "G", "pianoNotes": "GHD", "inversion": 2 }] },
+        { "id": "id_395_14cro", "type": "lyric", "text": "Same old empty feeling in your heart", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_393_venh1", "position": 9,  "name": "A", "pianoNotes": "AC#E", "inversion": 1 }, { "id": "id_394_rxc2p", "position": 37, "name": "F#m", "pianoNotes": "F#AC#", "inversion": 2 }] },
+        { "id": "id_399_g3u33", "type": "lyric", "text": "'Cause love comes slow and it goes so fast", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_396_3gxsc", "position": 18, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }, { "id": "id_397_jlb1t", "position": 41, "name": "G", "pianoNotes": "GHD", "inversion": 2 }, { "id": "id_398_q6ufz", "position": 53, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] },
+        { "id": "id_402_r4j13", "type": "lyric", "text": "Well you see her when you fall asleep", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_400_pc0ep", "position": 11, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }, { "id": "id_401_kdo04", "position": 39, "name": "G", "pianoNotes": "GHD", "inversion": 2 }] },
+        { "id": "id_405_n1c3q", "type": "lyric", "text": "But never to touch and never to keep", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_403_74q8i", "position": 13, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }, { "id": "id_404_lqjai", "position": 38, "name": "F#m", "pianoNotes": "F#AC#", "inversion": 2 }] },
+        { "id": "id_407_4l2tz", "type": "lyric", "text": "'Cause you loved her too much", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_406_d2upl", "position": 25, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }] },
+        { "id": "id_410_x9wek", "type": "lyric", "text": "And you dived too deep", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_408_dicfs", "position": 15, "name": "G", "pianoNotes": "GHD", "inversion": 2 }, { "id": "id_409_r5mss", "position": 28, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] }
+      ] },
+    { "id": "id_412_8rs3a", "label": "Chorus (ohne letzte Zeile)", "pageBreakBefore": false, "lines": [] },
+    { "id": "id_428_lothy", "label": "Bridge", "pageBreakBefore": false,
+      "lines": [
+        { "id": "id_414_4v14v", "type": "lyric", "text": "And you let her go", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_413_ux1lc", "position": 16, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }] },
+        { "id": "id_417_xxoih", "type": "lyric", "text": "Ooooo   ooooo     oooooo", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_415_d1m0x", "position": 8, "name": "G", "pianoNotes": "GHD", "inversion": 2 }, { "id": "id_416_ee1m3", "position": 18, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] },
+        { "id": "id_419_zh4y8", "type": "lyric", "text": "And you let her go", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_418_j07mo", "position": 16, "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 }] },
+        { "id": "id_422_dxeze", "type": "lyric", "text": "Ooooooo   ooooo      ooooo", "repeat": "", "bold": false, "formats": [],
+          "chords": [{ "id": "id_420_qll3r", "position": 10, "name": "G", "pianoNotes": "GHD", "inversion": 2 }, { "id": "id_421_s3ki3", "position": 21, "name": "A", "pianoNotes": "AC#E", "inversion": 1 }] },
+        { "id": "id_427_1j4zp", "type": "lyric", "text": "And you let her go", "repeat": "", "bold": false, "formats": [],
+          "chords": [
+            { "id": "id_423_y7f4l", "position": 16, "name": "Hm",  "pianoNotes": "HDF#",  "inversion": 1 },
+            { "id": "id_424_xok88", "position": 29, "name": "G",   "pianoNotes": "GHD",   "inversion": 2 },
+            { "id": "id_425_yb6oj", "position": 38, "name": "A",   "pianoNotes": "AC#E",  "inversion": 1 },
+            { "id": "id_426_22hlr", "position": 49, "name": "F#m", "pianoNotes": "F#AC#", "inversion": 2 }
+          ] }
+      ] },
+    { "id": "id_433_yn0mq", "label": "Interlude", "pageBreakBefore": false,
+      "lines": [{ "id": "id_432_dpf75", "type": "lyric", "text": "", "repeat": "", "bold": false, "formats": [],
+        "chords": [
+          { "id": "id_429_0sdro", "position": 0,  "name": "Hm", "pianoNotes": "HDF#", "inversion": 1 },
+          { "id": "id_430_h30f3", "position": 7,  "name": "G",  "pianoNotes": "GHD",  "inversion": 2 },
+          { "id": "id_431_hugmh", "position": 13, "name": "A",  "pianoNotes": "AC#E", "inversion": 1 }
+        ] }] },
+    { "id": "id_434_5hux7", "label": "2 x Chorus (ohne letzte Zeile, beim 2. ausfaden)", "pageBreakBefore": false, "lines": [] }
+  ]
+}
