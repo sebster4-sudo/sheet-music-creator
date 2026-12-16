@@ -29,244 +29,499 @@
   },
   "sections": [
     {
-      "id": "sec1",
+      "id": "id_667_s0hc4",
       "label": "1",
+      "pageBreakBefore": false,
       "lines": [
         {
-          "id": "l1",
+          "id": "id_663_lmp2z",
           "type": "lyric",
-          "text": "**Ra**dharani - **Ma**ha**ra**ni",
+          "text": "Radharani - Maharani",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c1",
+              "id": "id_661_i91ue",
               "position": 0,
               "name": "A",
               "pianoNotes": "AC#E",
-              "guitarName": "A"
+              "inversion": 0
             },
             {
-              "id": "c2",
-              "position": 18,
+              "id": "id_662_at4r0",
+              "position": 12,
               "name": "E",
-              "pianoNotes": "HEG#",
-              "guitarName": "E"
+              "pianoNotes": "EG#H",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 12,
+              "end": 14,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 16,
+              "end": 18,
+              "bold": true,
+              "italic": false
             }
           ]
         },
         {
-          "id": "l2",
+          "id": "id_666_o1i18",
           "type": "lyric",
-          "text": "**Ra**dha**ra**ni -     **Vrin**dava**nesh**wari",
+          "text": "Radharani -     Vrindavaneshwari",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c3",
+              "id": "id_664_g7sgu",
               "position": 0,
               "name": "Hm",
               "pianoNotes": "HDF#",
-              "guitarName": "Bm"
+              "inversion": 0
             },
             {
-              "id": "c4",
-              "position": 20,
+              "id": "id_665_lxr9w",
+              "position": 13,
               "name": "D",
-              "pianoNotes": "ADF#",
-              "guitarName": "D"
+              "pianoNotes": "DF#A",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 5,
+              "end": 7,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 16,
+              "end": 20,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 24,
+              "end": 28,
+              "bold": true,
+              "italic": false
             }
           ]
         }
       ]
     },
     {
-      "id": "sec2",
+      "id": "id_677_iau6w",
       "label": "2",
+      "pageBreakBefore": false,
       "lines": [
         {
-          "id": "l3",
+          "id": "id_669_ukjod",
           "type": "lyric",
-          "text": "**Ra**dhe **Ra**dhe **Ra**dhe Go**vin**da",
+          "text": "Radhe Radhe Radhe Govinda",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c5",
+              "id": "id_668_jrmfb",
               "position": 0,
               "name": "A",
               "pianoNotes": "AC#E",
-              "guitarName": "A"
+              "inversion": 0
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 6,
+              "end": 8,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 12,
+              "end": 14,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 20,
+              "end": 23,
+              "bold": true,
+              "italic": false
             }
           ]
         },
         {
-          "id": "l4",
+          "id": "id_671_e1wpa",
           "type": "lyric",
-          "text": "**Ra**dhe **Ra**dhe **Ra**dhe Shyam",
+          "text": "Radhe Radhe Radhe Shyam",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c6",
+              "id": "id_670_v884r",
               "position": 0,
               "name": "E",
-              "pianoNotes": "HEG#",
-              "guitarName": "E"
+              "pianoNotes": "EG#H",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 6,
+              "end": 8,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 12,
+              "end": 14,
+              "bold": true,
+              "italic": false
             }
           ]
         },
         {
-          "id": "l5",
+          "id": "id_673_vtmji",
           "type": "lyric",
-          "text": "**Ra**dhe **Ra**dhe **Ra**dhe Go**vin**da",
+          "text": "Radhe Radhe Radhe Govinda",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c7",
+              "id": "id_672_9e8nb",
               "position": 0,
               "name": "Hm",
               "pianoNotes": "HDF#",
-              "guitarName": "Bm"
+              "inversion": 0
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 6,
+              "end": 8,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 12,
+              "end": 14,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 20,
+              "end": 23,
+              "bold": true,
+              "italic": false
             }
           ]
         },
         {
-          "id": "l6",
+          "id": "id_676_jepyf",
           "type": "lyric",
-          "text": "   Go**vin**da         Go**vin**da",
+          "text": "   Govinda         Govinda",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c8",
+              "id": "id_674_56gdh",
               "position": 0,
               "name": "D",
-              "pianoNotes": "ADF#",
-              "guitarName": "D"
+              "pianoNotes": "DF#A",
+              "inversion": 2
             },
             {
-              "id": "c9",
-              "position": 21,
-              "name": "E",
-              "pianoNotes": "HEG#",
-              "guitarName": "E"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec3",
-      "label": "3",
-      "lines": [
-        {
-          "id": "l7",
-          "type": "lyric",
-          "text": "**Ra**dharani Ki **__Jay__**  Maharani Ki **__Jay__**",
-          "bold": false,
-          "chords": [
-            {
-              "id": "c10",
-              "position": 19,
-              "name": "A",
-              "pianoNotes": "AC#E",
-              "guitarName": "A"
-            },
-            {
-              "id": "c11",
-              "position": 36,
-              "name": "E",
-              "pianoNotes": "HEG#",
-              "guitarName": "E"
-            }
-          ]
-        },
-        {
-          "id": "l8",
-          "type": "lyric",
-          "text": "**Rad**harani       **Vrin**dava**nesh**wari",
-          "bold": false,
-          "chords": [
-            {
-              "id": "c12",
-              "position": 0,
-              "name": "Hm",
-              "pianoNotes": "HDF#",
-              "guitarName": "Bm"
-            },
-            {
-              "id": "c13",
+              "id": "id_675_vi0nn",
               "position": 17,
-              "name": "D",
-              "pianoNotes": "ADF#",
-              "guitarName": "D"
+              "name": "E",
+              "pianoNotes": "EG#H",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 5,
+              "end": 8,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 21,
+              "end": 24,
+              "bold": true,
+              "italic": false
             }
           ]
         }
       ]
     },
     {
-      "id": "sec4",
-      "label": "4",
+      "id": "id_684_1lr94",
+      "label": "3",
+      "pageBreakBefore": false,
       "lines": [
         {
-          "id": "l9",
+          "id": "id_680_5upm0",
           "type": "lyric",
-          "text": "Jay Shri **__Ra__**dhe* - Resp.*",
+          "text": "Radharani Ki Jay  Maharani Ki Jay",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c14",
+              "id": "id_678_jhx2s",
+              "position": 13,
+              "name": "A",
+              "pianoNotes": "AC#E",
+              "inversion": 0
+            },
+            {
+              "id": "id_679_shcfq",
+              "position": 31,
+              "name": "E",
+              "pianoNotes": "EG#H",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 13,
+              "end": 16,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 30,
+              "end": 33,
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "id": "id_683_u62qc",
+          "type": "lyric",
+          "text": "Radharani       Vrindavaneshwari",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_681_57pwz",
+              "position": 0,
+              "name": "Hm",
+              "pianoNotes": "HDF#",
+              "inversion": 0
+            },
+            {
+              "id": "id_682_z9ege",
+              "position": 14,
+              "name": "D",
+              "pianoNotes": "DF#A",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 3,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 16,
+              "end": 20,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 24,
+              "end": 28,
+              "bold": true,
+              "italic": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id_693_24a0e",
+      "label": "4",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_686_rjdi0",
+          "type": "lyric",
+          "text": "Jay Shri Radhe - Resp.",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_685_8w6t8",
               "position": 9,
               "name": "A",
               "pianoNotes": "AC#E",
-              "guitarName": "A"
+              "inversion": 0
+            }
+          ],
+          "formats": [
+            {
+              "start": 9,
+              "end": 11,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 14,
+              "end": 22,
+              "bold": false,
+              "italic": true
             }
           ]
         },
         {
-          "id": "l10",
+          "id": "id_688_5ew3l",
           "type": "lyric",
-          "text": "**Ra**dhe Go__**vin**__da *- Resp.*",
+          "text": "Radhe Govinda - Resp.",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c15",
-              "position": 14,
+              "id": "id_687_d94wn",
+              "position": 8,
               "name": "E",
-              "pianoNotes": "HEG#",
-              "guitarName": "E"
+              "pianoNotes": "EG#H",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 8,
+              "end": 11,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 14,
+              "end": 21,
+              "bold": false,
+              "italic": true
             }
           ]
         },
         {
-          "id": "l11",
+          "id": "id_690_zsf9x",
           "type": "lyric",
-          "text": "**Ra**dhe __Shyam__ *- Resp.*",
+          "text": "Radhe Shyam - Resp.",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c16",
-              "position": 12,
+              "id": "id_689_zo8mj",
+              "position": 7,
               "name": "Hm",
               "pianoNotes": "HDF#",
-              "guitarName": "Bm"
+              "inversion": 0
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 12,
+              "end": 19,
+              "bold": false,
+              "italic": true
             }
           ]
         },
         {
-          "id": "l12",
+          "id": "id_692_anuxq",
           "type": "lyric",
-          "text": "**Ra**dhe __Shyam__ *- Resp.*",
+          "text": "Radhe Shyam - Resp.",
+          "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "c17",
-              "position": 12,
+              "id": "id_691_6etr7",
+              "position": 8,
               "name": "D",
-              "pianoNotes": "ADF#",
-              "guitarName": "D"
+              "pianoNotes": "DF#A",
+              "inversion": 2
+            }
+          ],
+          "formats": [
+            {
+              "start": 0,
+              "end": 2,
+              "bold": true,
+              "italic": false
+            },
+            {
+              "start": 12,
+              "end": 19,
+              "bold": false,
+              "italic": true
             }
           ]
         }
       ]
     }
   ],
-  "capo": 2
+  "capo": 2,
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "qrCodes": [],
+  "lineGap": 0.7,
+  "chordSize": 32
 }
