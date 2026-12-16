@@ -3,7 +3,7 @@
   "artist": "Aquario",
   "capoInfo": "",
   "capo": 0,
-  "chordDisplayMode": "akkord",
+  "chordDisplayMode": "piano",
   "notation": "sharp-de",
   "pianoStack": false,
   "showSecondaryChords": false,
@@ -35,8 +35,8 @@
               "id": "id_4_8y7g0",
               "position": 0,
               "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "pianoNotes": "ADF#",
+              "inversion": 2
             },
             {
               "id": "id_5_60ujq",
@@ -45,7 +45,8 @@
               "pianoNotes": "ACE",
               "inversion": 0
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_8_kyrse",
@@ -58,10 +59,11 @@
               "id": "id_7_scdw0",
               "position": 7,
               "name": "Em",
-              "pianoNotes": "EGH",
-              "inversion": 0
+              "pianoNotes": "HEG",
+              "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_10_0wl9z",
@@ -74,10 +76,11 @@
               "id": "id_9_8bbo0",
               "position": 6,
               "name": "G",
-              "pianoNotes": "GHD",
-              "inversion": 0
+              "pianoNotes": "HDG",
+              "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_12_21as4",
@@ -90,10 +93,11 @@
               "id": "id_11_a82la",
               "position": 2,
               "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "pianoNotes": "ADF#",
+              "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_14_y3rwb",
@@ -109,7 +113,8 @@
               "pianoNotes": "ACE",
               "inversion": 0
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_16_u15xf",
@@ -122,10 +127,11 @@
               "id": "id_15_zvbrh",
               "position": 0,
               "name": "Em",
-              "pianoNotes": "EGH",
-              "inversion": 0
+              "pianoNotes": "HEG",
+              "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_18_mwfjj",
@@ -138,10 +144,11 @@
               "id": "id_17_brcod",
               "position": 6,
               "name": "G",
-              "pianoNotes": "GHD",
-              "inversion": 0
+              "pianoNotes": "HDG",
+              "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_20_ts8ce",
@@ -154,10 +161,11 @@
               "id": "id_19_8vthr",
               "position": 10,
               "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "pianoNotes": "ADF#",
+              "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     },
@@ -177,8 +185,8 @@
               "id": "id_22_bnygh",
               "position": 0,
               "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "pianoNotes": "ADF#",
+              "inversion": 2
             },
             {
               "id": "id_23_got1i",
@@ -187,7 +195,8 @@
               "pianoNotes": "ACE",
               "inversion": 0
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_26_j90df",
@@ -200,10 +209,11 @@
               "id": "id_25_cqrro",
               "position": 0,
               "name": "Em",
-              "pianoNotes": "EGH",
-              "inversion": 0
+              "pianoNotes": "HEG",
+              "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_28_kfu0f",
@@ -216,10 +226,11 @@
               "id": "id_27_sl9rq",
               "position": 0,
               "name": "G",
-              "pianoNotes": "GHD",
-              "inversion": 0
+              "pianoNotes": "HDG",
+              "inversion": 1
             }
-          ]
+          ],
+          "formats": []
         },
         {
           "id": "id_30_9z3zv",
@@ -232,10 +243,11 @@
               "id": "id_29_lgkze",
               "position": 9,
               "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "pianoNotes": "ADF#",
+              "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     },
@@ -255,8 +267,8 @@
               "id": "id_32_k36x2",
               "position": 0,
               "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "pianoNotes": "ADF#",
+              "inversion": 2
             },
             {
               "id": "id_33_z36dc",
@@ -269,29 +281,34 @@
               "id": "id_34_hh9gg",
               "position": 10,
               "name": "Em",
-              "pianoNotes": "EGH",
-              "inversion": 0
+              "pianoNotes": "HEG",
+              "inversion": 2
             },
             {
               "id": "id_35_p2xaj",
               "position": 20,
               "name": "G",
-              "pianoNotes": "GHD",
-              "inversion": 0
+              "pianoNotes": "HDG",
+              "inversion": 1
             },
             {
               "id": "id_36_id6nz",
               "position": 37,
               "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "pianoNotes": "ADF#",
+              "inversion": 2
             }
-          ]
+          ],
+          "formats": []
         }
       ]
     }
   ],
   "textSize": 24,
   "chordSize": 24,
-  "lineGap": 0.9
+  "lineGap": 0.9,
+  "showPianoNotes": false,
+  "showChordLegend": true,
+  "qrCodes": [],
+  "showCapoInfo": false
 }
