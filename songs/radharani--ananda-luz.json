@@ -51,7 +51,7 @@
               "id": "id_662_at4r0",
               "position": 12,
               "name": "E",
-              "pianoNotes": "EG#H",
+              "pianoNotes": "HEG#",
               "inversion": 2
             }
           ],
@@ -94,7 +94,7 @@
               "id": "id_665_lxr9w",
               "position": 13,
               "name": "D",
-              "pianoNotes": "DF#A",
+              "pianoNotes": "ADF#",
               "inversion": 2
             }
           ],
@@ -185,7 +185,7 @@
               "id": "id_670_v884r",
               "position": 0,
               "name": "E",
-              "pianoNotes": "EG#H",
+              "pianoNotes": "HEG#",
               "inversion": 2
             }
           ],
@@ -263,14 +263,14 @@
               "id": "id_674_56gdh",
               "position": 0,
               "name": "D",
-              "pianoNotes": "DF#A",
+              "pianoNotes": "ADF#",
               "inversion": 2
             },
             {
               "id": "id_675_vi0nn",
               "position": 17,
               "name": "E",
-              "pianoNotes": "EG#H",
+              "pianoNotes": "HEG#",
               "inversion": 2
             }
           ],
@@ -314,7 +314,7 @@
               "id": "id_679_shcfq",
               "position": 31,
               "name": "E",
-              "pianoNotes": "EG#H",
+              "pianoNotes": "HEG#",
               "inversion": 2
             }
           ],
@@ -357,7 +357,7 @@
               "id": "id_682_z9ege",
               "position": 14,
               "name": "D",
-              "pianoNotes": "DF#A",
+              "pianoNotes": "ADF#",
               "inversion": 2
             }
           ],
@@ -430,7 +430,7 @@
               "id": "id_687_d94wn",
               "position": 8,
               "name": "E",
-              "pianoNotes": "EG#H",
+              "pianoNotes": "HEG#",
               "inversion": 2
             }
           ],
@@ -496,7 +496,7 @@
               "id": "id_691_6etr7",
               "position": 8,
               "name": "D",
-              "pianoNotes": "DF#A",
+              "pianoNotes": "ADF#",
               "inversion": 2
             }
           ],
