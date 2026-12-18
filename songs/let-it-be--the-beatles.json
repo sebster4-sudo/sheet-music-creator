@@ -1,0 +1,1078 @@
+{
+  "title": "Let It Be",
+  "artist": "The Beatles",
+  "capoInfo": "",
+  "capo": 6,
+  "showCapoInfo": false,
+  "chordDisplayMode": "piano",
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "notation": "sharp-de",
+  "pianoStack": false,
+  "showSecondaryChords": false,
+  "showGuitarLine": false,
+  "layout": "single",
+  "links": [],
+  "description": "",
+  "image": null,
+  "qrCodes": [],
+  "sections": [
+    {
+      "id": "id_17384_1deu4",
+      "label": "Intro",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17383_2v4qt",
+          "type": "lyric",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17375_lrxy8",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17376_8dy8y",
+              "position": 3,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17377_6sqi8",
+              "position": 6,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17378_e7wa8",
+              "position": 9,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17379_nku78",
+              "position": 14,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17380_lx1x9",
+              "position": 17,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17381_wiem6",
+              "position": 19,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17382_mu0dg",
+              "position": 21,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17390_7ag5r",
+      "label": "Strophe 1",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17389_ik1ja",
+          "type": "lyric",
+          "text": "when I find myself in times of troubles  Mother Mary comes to me",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17385_j2p1s",
+              "position": 8,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17386_z1xpa",
+              "position": 23,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17387_blkdc",
+              "position": 41,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17388_86dbv",
+              "position": 54,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17406_0o6fl",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17395_31whm",
+          "type": "lyric",
+          "text": "speaking words of  wisdom let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17391_32mw1",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17392_3u5w0",
+              "position": 20,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17393_mc776",
+              "position": 34,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17394_fsqqt",
+              "position": 40,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17400_wtp3w",
+          "type": "lyric",
+          "text": "and in my hour of darkness she is standing right in front of me",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17396_97nyr",
+              "position": 4,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17397_809hg",
+              "position": 19,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17398_opx1n",
+              "position": 36,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17399_yl0h8",
+              "position": 54,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17405_nrbqa",
+          "type": "lyric",
+          "text": "speaking words of wisdom let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17401_vmsqv",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17402_uw34t",
+              "position": 19,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17403_ox1hs",
+              "position": 33,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17404_5hn87",
+              "position": 41,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17416_ew2dk",
+      "label": "Refrain",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17415_0pewv",
+          "type": "lyric",
+          "text": "Let it be,       let it be,         let it be,     let it be             whisper words of wisdom let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17407_9qaac",
+              "position": 8,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17408_ffh8d",
+              "position": 25,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17409_jfcfk",
+              "position": 43,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17410_9cur0",
+              "position": 58,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17411_7dzm9",
+              "position": 73,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17412_i91fm",
+              "position": 90,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17413_ybfz0",
+              "position": 104,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17414_bnuos",
+              "position": 112,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17437_xj7ao",
+      "label": "Strophe 2",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17421_uctoa",
+          "type": "lyric",
+          "text": "and when the broken-hearted people living in the world agree",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17417_03wtf",
+              "position": 5,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17418_n2cyk",
+              "position": 21,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17419_54sh7",
+              "position": 35,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17420_j6jd1",
+              "position": 50,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17426_to4gw",
+          "type": "lyric",
+          "text": "there will be an answer let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17422_267ta",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17423_lme3r",
+              "position": 17,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17424_af3z2",
+              "position": 31,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17425_ek1pl",
+              "position": 37,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17431_j22vq",
+          "type": "lyric",
+          "text": "For though they may be parted, there is still a chance that they will see",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17427_aktjj",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17428_eas4u",
+              "position": 26,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17429_j8p2i",
+              "position": 40,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17430_ye5e1",
+              "position": 62,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17436_ker2w",
+          "type": "lyric",
+          "text": "there will be an answer let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17432_fks4i",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17433_s33x5",
+              "position": 18,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17434_cnw83",
+              "position": 31,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17435_f7xcv",
+              "position": 37,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17456_r14qh",
+      "label": "Refrain",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17446_aijoa",
+          "type": "lyric",
+          "text": "Let it be,       let it be,         let it be,     let it be           there will be an answer let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17438_yipnw",
+              "position": 7,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17439_kubad",
+              "position": 24,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17440_edeyh",
+              "position": 43,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17441_o6dg0",
+              "position": 58,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17442_5rgoh",
+              "position": 71,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17443_ligkw",
+              "position": 88,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17444_05qq1",
+              "position": 102,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17445_3erkl",
+              "position": 109,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17455_ixa7p",
+          "type": "lyric",
+          "text": "Let it be,       let it be,         let it be,     let it be           whisper words of wisdom let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17447_jq5k3",
+              "position": 7,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17448_joti1",
+              "position": 24,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17449_v0ekq",
+              "position": 43,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17450_06fdj",
+              "position": 58,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17451_tc141",
+              "position": 71,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17452_i2t6l",
+              "position": 88,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17453_n326v",
+              "position": 102,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17454_mmvjy",
+              "position": 109,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17477_cthby",
+      "label": "Strophe 3",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17461_vlnw3",
+          "type": "lyric",
+          "text": "and when the night is cloudy there is still a light that shines on me",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17457_fiv58",
+              "position": 4,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17458_jgfuc",
+              "position": 24,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17459_6oikr",
+              "position": 39,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17460_2c6h0",
+              "position": 58,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17466_lz209",
+          "type": "lyric",
+          "text": "shine until tomorrow let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17462_zdbn1",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17463_ci85s",
+              "position": 15,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17464_dswhh",
+              "position": 28,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17465_bbbhx",
+              "position": 34,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17471_vys76",
+          "type": "lyric",
+          "text": "I wake up to the sound of music Mother Mary comes to me",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17467_vnz05",
+              "position": 3,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17468_xv6du",
+              "position": 18,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17469_57dh7",
+              "position": 32,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17470_xuacw",
+              "position": 45,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17476_s1dq1",
+          "type": "lyric",
+          "text": "speaking words of wisdom let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17472_fd76o",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17473_cdfuq",
+              "position": 18,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17474_6cuam",
+              "position": 32,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17475_jxza9",
+              "position": 38,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17505_la8p1",
+      "label": "Refrain",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17486_mulj6",
+          "type": "lyric",
+          "text": "Let it be,       let it be,         let it be,     let it be           there will be an answer let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17478_smwkm",
+              "position": 7,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17479_flqcy",
+              "position": 24,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17480_6wi0w",
+              "position": 43,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17481_02qql",
+              "position": 58,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17482_hfj3f",
+              "position": 71,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17483_nf9b7",
+              "position": 88,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17484_wfyv3",
+              "position": 102,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17485_9u96u",
+              "position": 110,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17495_hnusa",
+          "type": "lyric",
+          "text": "Let it be,       let it be,         let it be,     let it be           there will be an answer let it be",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17487_12h7d",
+              "position": 7,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17488_hf72a",
+              "position": 24,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17489_sm92t",
+              "position": 43,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17490_uyf1d",
+              "position": 58,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17491_fqiud",
+              "position": 71,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17492_jomta",
+              "position": 88,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17493_s4ktr",
+              "position": 102,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17494_iuvec",
+              "position": 110,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_17504_yrttj",
+          "type": "lyric",
+          "text": "Let it be,       let it be,         let it be,     let it be           whisper words of wisdom let it be eeeeeee",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17496_sxq6h",
+              "position": 7,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_17497_ejgfm",
+              "position": 24,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17498_qfg2n",
+              "position": 43,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17499_x0sxk",
+              "position": 58,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17500_p999o",
+              "position": 71,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17501_gzpkq",
+              "position": 88,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17502_u1ant",
+              "position": 102,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17503_zavle",
+              "position": 112,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_17516_1rydb",
+      "label": "Outro",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_17515_018ed",
+          "type": "lyric",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_17506_725xi",
+              "position": 0,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17507_litld",
+              "position": 2,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17508_f6u2m",
+              "position": 4,
+              "name": "Dm",
+              "pianoNotes": "DFA",
+              "inversion": 0
+            },
+            {
+              "id": "id_17509_0hots",
+              "position": 7,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_17510_01e3c",
+              "position": 12,
+              "name": "A#",
+              "pianoNotes": "A#DF",
+              "inversion": 0
+            },
+            {
+              "id": "id_17511_9vqu8",
+              "position": 15,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17512_sjbmj",
+              "position": 17,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_17513_3wvsl",
+              "position": 19,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            },
+            {
+              "id": "id_17514_i8tze",
+              "position": 21,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        }
+      ]
+    }
+  ],
+  "textSize": 24,
+  "chordSize": 22,
+  "lineGap": 0
+}
