@@ -1,0 +1,284 @@
+{
+  "title": "Bam Bhole",
+  "artist": "Krishnabai, Jai Sahaja!, Mooji Mala",
+  "capoInfo": "Capo 6: Em - D - G - C - Cm - D - C | Em - D - C",
+  "capo": 6,
+  "showCapoInfo": true,
+  "chordDisplayMode": "piano",
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "notation": "sharp-de",
+  "pianoStack": false,
+  "showSecondaryChords": false,
+  "showGuitarLine": false,
+  "layout": "two-column",
+  "links": [],
+  "description": "Mit ‚Bam Bhole‘ rufen wir Shiva an – als die freundliche, transformative Kraft, die alles Schwere und Alte in uns auflöst und Raum für Neues schafft. Im zweiten Teil feiern wir mit ‚Jai Sita Rama, Jai Hanuman‘ die bedingungslose Liebe, Hingabe und innere Stärke.\nSita & Rama: Das göttliche Paar - Sita steht für das weibliche Prinzip, Natur, Hingabe und Mitgefühl; Rama steht für das männliche Prinzip, Rechtschaffenheit, Klarheit & Bewusstsein.",
+  "image": null,
+  "qrCodes": [
+    {
+      "label": "Melodie:",
+      "url": "https://www.youtube.com/watch?v=7m2CQZOxxZw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "id_3450_6bt8q",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_3441_15gp9",
+          "type": "lyric",
+          "text": "Bam Bhole, Bam Bhole,",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3439_9bavf",
+              "position": 1,
+              "name": "A#m",
+              "pianoNotes": "A#C#F",
+              "inversion": 0
+            },
+            {
+              "id": "id_3440_qmqf1",
+              "position": 12,
+              "name": "G#",
+              "pianoNotes": "G#CD#",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_3444_h7dho",
+          "type": "lyric",
+          "text": "Bam Bhole, Bam Bhole___",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3442_7x7g1",
+              "position": 1,
+              "name": "C#",
+              "pianoNotes": "C#FG#",
+              "inversion": 2
+            },
+            {
+              "id": "id_3443_guyc1",
+              "position": 12,
+              "name": "F#",
+              "pianoNotes": "F#BC#",
+              "inversion": 1
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_3447_3qtn3",
+          "type": "lyric",
+          "text": "Bam Bhole, Bam Bhole,",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3445_rcvg0",
+              "position": 1,
+              "name": "F#m",
+              "pianoNotes": "F#AC#",
+              "inversion": 1
+            },
+            {
+              "id": "id_3446_wqf7o",
+              "position": 12,
+              "name": "G#",
+              "pianoNotes": "G#CD#",
+              "inversion": 0
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_3449_ei0lv",
+          "type": "lyric",
+          "text": "Ba(-a-a)m",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3448_xg2d2",
+              "position": 1,
+              "name": "F#",
+              "pianoNotes": "F#BC#",
+              "inversion": 1
+            }
+          ],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_3471_14ldq",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_3454_81om6",
+          "type": "lyric",
+          "text": "Jai  Si-i-i    -ita Ra-a-am",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3451_qu7t6",
+              "position": 5,
+              "name": "A#m",
+              "pianoNotes": "A#C#F",
+              "inversion": 0
+            },
+            {
+              "id": "id_3452_c5a3x",
+              "position": 16,
+              "name": "G#",
+              "pianoNotes": "G#CD#",
+              "inversion": 0
+            },
+            {
+              "id": "id_3453_qgnql",
+              "position": 21,
+              "name": "F#",
+              "pianoNotes": "F#BC#",
+              "inversion": 1
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_3458_by72q",
+          "type": "lyric",
+          "text": "Jai (-ai -ai -ai)      Hanuman",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3455_rhxmq",
+              "position": 0,
+              "name": "A#m",
+              "pianoNotes": "A#C#F",
+              "inversion": 0
+            },
+            {
+              "id": "id_3456_a2nvy",
+              "position": 14,
+              "name": "G#",
+              "pianoNotes": "G#CD#",
+              "inversion": 0
+            },
+            {
+              "id": "id_3457_ckppv",
+              "position": 27,
+              "name": "F#",
+              "pianoNotes": "F#BC#",
+              "inversion": 1
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_3462_yv7fr",
+          "type": "lyric",
+          "text": "Jai  Ra-a-a  -ama   Sita",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3459_rvig8",
+              "position": 6,
+              "name": "A#m",
+              "pianoNotes": "A#C#F",
+              "inversion": 0
+            },
+            {
+              "id": "id_3460_9zrtw",
+              "position": 14,
+              "name": "G#",
+              "pianoNotes": "G#CD#",
+              "inversion": 0
+            },
+            {
+              "id": "id_3461_n9btu",
+              "position": 21,
+              "name": "F#",
+              "pianoNotes": "F#BC#",
+              "inversion": 1
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_3466_62t4u",
+          "type": "lyric",
+          "text": "Jai (-ai -ai -ai)      Hanuman",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3463_s9o87",
+              "position": 0,
+              "name": "A#m",
+              "pianoNotes": "A#C#F",
+              "inversion": 0
+            },
+            {
+              "id": "id_3464_ugr1o",
+              "position": 14,
+              "name": "G#",
+              "pianoNotes": "G#CD#",
+              "inversion": 0
+            },
+            {
+              "id": "id_3465_q7854",
+              "position": 27,
+              "name": "F#",
+              "pianoNotes": "F#BC#",
+              "inversion": 1
+            }
+          ],
+          "formats": []
+        },
+        {
+          "id": "id_3470_pndol",
+          "type": "lyric",
+          "text": "Jai (-ai -ai -ai)      Hanuman",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_3467_281nt",
+              "position": 0,
+              "name": "A#m",
+              "pianoNotes": "A#C#F",
+              "inversion": 0
+            },
+            {
+              "id": "id_3468_ya2ch",
+              "position": 14,
+              "name": "G#",
+              "pianoNotes": "G#CD#",
+              "inversion": 0
+            },
+            {
+              "id": "id_3469_ouawm",
+              "position": 27,
+              "name": "F#",
+              "pianoNotes": "F#BC#",
+              "inversion": 1
+            }
+          ],
+          "formats": []
+        }
+      ]
+    }
+  ]
+}
