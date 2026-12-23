@@ -35,8 +35,8 @@
               "id": "id_36_ymtok",
               "position": 0,
               "name": "E",
-              "pianoNotes": "EG#H",
-              "inversion": 0
+              "pianoNotes": "HEG#",
+              "inversion": 2
             },
             {
               "id": "id_37_9dwwg",
@@ -59,8 +59,8 @@
               "id": "id_39_msbhm",
               "position": 7,
               "name": "F#m",
-              "pianoNotes": "F#AC#",
-              "inversion": 0
+              "pianoNotes": "AC#F#",
+              "inversion": 1
             }
           ],
           "formats": []
@@ -93,8 +93,8 @@
               "id": "id_43_g1n1l",
               "position": 2,
               "name": "E",
-              "pianoNotes": "EG#H",
-              "inversion": 0
+              "pianoNotes": "HEG#",
+              "inversion": 2
             }
           ],
           "formats": []
@@ -127,8 +127,8 @@
               "id": "id_47_o83in",
               "position": 0,
               "name": "F#m",
-              "pianoNotes": "F#AC#",
-              "inversion": 0
+              "pianoNotes": "AC#F#",
+              "inversion": 1
             }
           ],
           "formats": []
@@ -161,8 +161,8 @@
               "id": "id_51_x9erl",
               "position": 10,
               "name": "E",
-              "pianoNotes": "EG#H",
-              "inversion": 0
+              "pianoNotes": "HEG#",
+              "inversion": 2
             }
           ],
           "formats": []
@@ -185,8 +185,8 @@
               "id": "id_54_nc31v",
               "position": 0,
               "name": "E",
-              "pianoNotes": "EG#H",
-              "inversion": 0
+              "pianoNotes": "HEG#",
+              "inversion": 2
             },
             {
               "id": "id_55_iwp2q",
@@ -209,8 +209,8 @@
               "id": "id_57_lgos1",
               "position": 0,
               "name": "F#m",
-              "pianoNotes": "F#AC#",
-              "inversion": 0
+              "pianoNotes": "AC#F#",
+              "inversion": 1
             }
           ],
           "formats": []
@@ -243,8 +243,8 @@
               "id": "id_61_3jgvg",
               "position": 9,
               "name": "E",
-              "pianoNotes": "EG#H",
-              "inversion": 0
+              "pianoNotes": "HEG#",
+              "inversion": 2
             }
           ],
           "formats": []
@@ -267,8 +267,8 @@
               "id": "id_64_ytrfl",
               "position": 1,
               "name": "E",
-              "pianoNotes": "EG#H",
-              "inversion": 0
+              "pianoNotes": "HEG#",
+              "inversion": 2
             },
             {
               "id": "id_65_p1gke",
@@ -281,8 +281,8 @@
               "id": "id_66_gnuy8",
               "position": 11,
               "name": "F#m",
-              "pianoNotes": "F#AC#",
-              "inversion": 0
+              "pianoNotes": "AC#F#",
+              "inversion": 1
             },
             {
               "id": "id_67_2a6xw",
@@ -295,8 +295,8 @@
               "id": "id_68_p7i0v",
               "position": 39,
               "name": "E",
-              "pianoNotes": "EG#H",
-              "inversion": 0
+              "pianoNotes": "HEG#",
+              "inversion": 2
             }
           ],
           "formats": []
