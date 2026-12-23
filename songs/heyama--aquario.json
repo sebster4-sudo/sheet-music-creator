@@ -1,8 +1,8 @@
 {
   "title": "Heyama",
   "artist": "Aquario",
-  "capoInfo": "",
-  "capo": 0,
+  "capoInfo": "Capo 2: D - Am - Em - G - D - Am - Em - G - D | C - Em - G - D - Am | Em - G - D",
+  "capo": 2,
   "chordDisplayMode": "piano",
   "notation": "sharp-de",
   "pianoStack": false,
@@ -20,26 +20,26 @@
   },
   "sections": [
     {
-      "id": "id_804_lcwis",
+      "id": "id_837_3a667",
       "label": "Verse",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_789_8l05m",
+          "id": "id_822_278n6",
           "type": "lyric",
           "text": "May the circle be open, but unbroken",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_787_07hci",
+              "id": "id_820_2q8el",
               "position": 0,
               "name": "E",
               "pianoNotes": "HEG#",
               "inversion": 2
             },
             {
-              "id": "id_788_tvydx",
+              "id": "id_821_6c3lv",
               "position": 8,
               "name": "Hm",
               "pianoNotes": "HDF#",
@@ -49,14 +49,14 @@
           "formats": []
         },
         {
-          "id": "id_791_116ow",
+          "id": "id_824_h7kdh",
           "type": "lyric",
           "text": "All we feel is welcome",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_790_zbj5f",
+              "id": "id_823_rtcxd",
               "position": 7,
               "name": "F#m",
               "pianoNotes": "AC#F#",
@@ -66,14 +66,14 @@
           "formats": []
         },
         {
-          "id": "id_793_6xvma",
+          "id": "id_826_77ucy",
           "type": "lyric",
           "text": "We’re sitting w/ our queens & peaceful warriors",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_792_0rjsv",
+              "id": "id_825_e4u4f",
               "position": 6,
               "name": "A",
               "pianoNotes": "AC#E",
@@ -83,14 +83,14 @@
           "formats": []
         },
         {
-          "id": "id_795_vieh7",
+          "id": "id_828_12bai",
           "type": "lyric",
           "text": "Embracing our inner child",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_794_a1w3b",
+              "id": "id_827_ljshe",
               "position": 4,
               "name": "E",
               "pianoNotes": "HEG#",
@@ -100,14 +100,14 @@
           "formats": []
         },
         {
-          "id": "id_797_av8re",
+          "id": "id_830_wztm0",
           "type": "lyric",
           "text": "Celebrating life, hearts beat as one",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_796_7bp6l",
+              "id": "id_829_gpmsh",
               "position": 6,
               "name": "Hm",
               "pianoNotes": "HDF#",
@@ -117,14 +117,14 @@
           "formats": []
         },
         {
-          "id": "id_799_n22h9",
+          "id": "id_832_uj2wy",
           "type": "lyric",
           "text": "The Ceremony has already begun",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_798_g71mv",
+              "id": "id_831_4p9xm",
               "position": 5,
               "name": "F#m",
               "pianoNotes": "AC#F#",
@@ -134,14 +134,14 @@
           "formats": []
         },
         {
-          "id": "id_801_80vmb",
+          "id": "id_834_pv4c4",
           "type": "lyric",
           "text": "every step we walk is a prayer",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_800_bnqf5",
+              "id": "id_833_reuyt",
               "position": 8,
               "name": "A",
               "pianoNotes": "AC#E",
@@ -151,14 +151,14 @@
           "formats": []
         },
         {
-          "id": "id_803_lrw0r",
+          "id": "id_836_hr6qt",
           "type": "lyric",
           "text": "let us be tender and let us be wild",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_802_s3dsw",
+              "id": "id_835_fvu7o",
               "position": 11,
               "name": "E",
               "pianoNotes": "HEG#",
@@ -170,19 +170,19 @@
       ]
     },
     {
-      "id": "id_813_qgypm",
+      "id": "id_846_1z6t0",
       "label": "Chorus 1",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_806_fil4c",
+          "id": "id_839_lbj58",
           "type": "lyric",
           "text": "Heyama heyama he-yo",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_805_snpnv",
+              "id": "id_838_w10mx",
               "position": 5,
               "name": "D",
               "pianoNotes": "DF#A",
@@ -192,14 +192,14 @@
           "formats": []
         },
         {
-          "id": "id_808_rtpxh",
+          "id": "id_841_x7i2n",
           "type": "lyric",
           "text": "Heyama heyama he-yo",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_807_gvgiw",
+              "id": "id_840_wu2gq",
               "position": 5,
               "name": "F#m",
               "pianoNotes": "AC#F#",
@@ -209,14 +209,14 @@
           "formats": []
         },
         {
-          "id": "id_810_1zwim",
+          "id": "id_843_5bs9h",
           "type": "lyric",
           "text": "Heyama heyama he-yo",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_809_og3tl",
+              "id": "id_842_cdfkw",
               "position": 5,
               "name": "A",
               "pianoNotes": "AC#E",
@@ -226,59 +226,66 @@
           "formats": []
         },
         {
-          "id": "id_812_s35zw",
+          "id": "id_845_4ubol",
           "type": "lyric",
           "text": "Heyama heyo (2x + 1x höher)",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_811_ewhet",
+              "id": "id_844_0r6vc",
               "position": 9,
               "name": "E",
               "pianoNotes": "HEG#",
               "inversion": 2
             }
           ],
-          "formats": []
+          "formats": [
+            {
+              "start": 12,
+              "end": 27,
+              "bold": false,
+              "italic": true
+            }
+          ]
         }
       ]
     },
     {
-      "id": "id_819_pr06y",
+      "id": "id_852_4v583",
       "label": "Chorus 2",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_818_p1ax8",
+          "id": "id_851_ad80m",
           "type": "lyric",
           "text": "Remember, remember, remember who you are",
           "repeat": "2x",
           "bold": false,
           "chords": [
             {
-              "id": "id_814_8zyj4",
+              "id": "id_847_anlzu",
               "position": 3,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_815_83nok",
+              "id": "id_848_17e5b",
               "position": 13,
               "name": "F#m",
               "pianoNotes": "AC#F#",
               "inversion": 1
             },
             {
-              "id": "id_816_zei1x",
+              "id": "id_849_b99os",
               "position": 23,
               "name": "A",
               "pianoNotes": "AC#E",
               "inversion": 0
             },
             {
-              "id": "id_817_i52pf",
+              "id": "id_850_lp377",
               "position": 37,
               "name": "E",
               "pianoNotes": "HEG#",
@@ -296,5 +303,5 @@
   "showPianoNotes": false,
   "showChordLegend": true,
   "qrCodes": [],
-  "showCapoInfo": false
+  "showCapoInfo": true
 }
