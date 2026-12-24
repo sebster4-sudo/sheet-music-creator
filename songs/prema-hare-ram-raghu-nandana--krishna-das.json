@@ -45,15 +45,15 @@
               "id": "id_118_0xp44",
               "position": 6,
               "name": "A#",
-              "pianoNotes": "A#DF",
+              "pianoNotes": "A#F",
               "inversion": 0
             },
             {
               "id": "id_119_5h28j",
               "position": 20,
               "name": "F",
-              "pianoNotes": "FAC",
-              "inversion": 0
+              "pianoNotes": "CF",
+              "inversion": 1
             }
           ],
           "melody": "                        A#F A#FC A#FD",
@@ -77,15 +77,15 @@
               "id": "id_122_x3o9z",
               "position": 7,
               "name": "G#",
-              "pianoNotes": "G#CD#",
+              "pianoNotes": "G#D#",
               "inversion": 0
             },
             {
               "id": "id_123_5uwdd",
               "position": 20,
               "name": "D#",
-              "pianoNotes": "D#GB",
-              "inversion": 0
+              "pianoNotes": "BD#",
+              "inversion": 1
             }
           ],
           "melody": "                      G#D# G#D# G#D G#C",
