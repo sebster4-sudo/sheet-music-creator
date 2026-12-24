@@ -2,8 +2,8 @@
   "title": "Prema Hare Ram - Raghu Nandana",
   "artist": "Krishna Das",
   "capoInfo": "",
-  "capo": 0,
-  "showCapoInfo": false,
+  "capo": 1,
+  "showCapoInfo": true,
   "chordDisplayMode": "piano",
   "showPianoNotes": true,
   "showChordLegend": false,
@@ -30,72 +30,75 @@
   ],
   "sections": [
     {
-      "id": "id_1218_2txr3",
+      "id": "id_121_yyyux",
       "label": "",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_1217_u4dv3",
+          "id": "id_120_hmwv7",
           "type": "lyric",
           "text": "Hare Rama Ra(-a)ma Ram",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_1215_0onkb",
+              "id": "id_118_0xp44",
               "position": 6,
               "name": "A#",
-              "pianoNotes": "A#F",
+              "pianoNotes": "A#DF",
               "inversion": 0
             },
             {
-              "id": "id_1216_p2dn0",
+              "id": "id_119_5h28j",
               "position": 20,
               "name": "F",
-              "pianoNotes": "FC",
+              "pianoNotes": "FAC",
               "inversion": 0
             }
           ],
+          "melody": "                        A#F A#FC A#FD",
           "formats": []
         }
       ]
     },
     {
-      "id": "id_1223_k4bi4",
+      "id": "id_126_lldy8",
       "label": "",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_1221_9uk8e",
+          "id": "id_124_4qfqx",
           "type": "lyric",
           "text": "Raghu Nandana Rama Ram",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_1219_dzism",
+              "id": "id_122_x3o9z",
               "position": 7,
               "name": "G#",
-              "pianoNotes": "G#D#",
+              "pianoNotes": "G#CD#",
               "inversion": 0
             },
             {
-              "id": "id_1220_ur4yq",
+              "id": "id_123_5uwdd",
               "position": 20,
               "name": "D#",
-              "pianoNotes": "BD#",
-              "inversion": 2
+              "pianoNotes": "D#GB",
+              "inversion": 0
             }
           ],
+          "melody": "                      G#D# G#D# G#D G#C",
           "formats": []
         },
         {
-          "id": "id_1222_f3ris",
+          "id": "id_125_p7qxo",
           "type": "lyric",
           "text": "(Sharanam Bhava Rama Ram)",
           "repeat": "",
           "bold": false,
           "chords": [],
+          "melody": "",
           "formats": [
             {
               "start": 0,
@@ -107,5 +110,7 @@
         }
       ]
     }
-  ]
+  ],
+  "showAltChords": false,
+  "altChordsTranspose": 2
 }
