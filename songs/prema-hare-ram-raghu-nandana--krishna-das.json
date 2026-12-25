@@ -30,58 +30,51 @@
   ],
   "sections": [
     {
-      "id": "id_121_yyyux",
+      "id": "id_433_rsosg",
       "label": "",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_120_hmwv7",
+          "id": "id_428_jfykb",
           "type": "lyric",
           "text": "Hare Rama Ra(-a)ma Ram",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_118_0xp44",
+              "id": "id_426_cz51y",
               "position": 6,
               "name": "A#",
               "pianoNotes": "A#F",
               "inversion": 0
             },
             {
-              "id": "id_119_5h28j",
+              "id": "id_427_7u1bm",
               "position": 20,
               "name": "F",
               "pianoNotes": "CF",
               "inversion": 1
             }
           ],
-          "melody": "                        A#F A#FC A#FD",
+          "melody": "                    A#F A#FC A#FD /  A#DF A#D#F A#DF",
           "formats": []
-        }
-      ]
-    },
-    {
-      "id": "id_126_lldy8",
-      "label": "",
-      "pageBreakBefore": false,
-      "lines": [
+        },
         {
-          "id": "id_124_4qfqx",
+          "id": "id_431_7fmah",
           "type": "lyric",
           "text": "Raghu Nandana Rama Ram",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_122_x3o9z",
+              "id": "id_429_fql0p",
               "position": 7,
               "name": "G#",
               "pianoNotes": "G#D#",
               "inversion": 0
             },
             {
-              "id": "id_123_5uwdd",
+              "id": "id_430_77x00",
               "position": 20,
               "name": "D#",
               "pianoNotes": "BD#",
@@ -92,7 +85,7 @@
           "formats": []
         },
         {
-          "id": "id_125_p7qxo",
+          "id": "id_432_hnvdn",
           "type": "lyric",
           "text": "(Sharanam Bhava Rama Ram)",
           "repeat": "",
@@ -107,6 +100,63 @@
               "italic": true
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "id_440_mhluz",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_436_cryu0",
+          "type": "lyric",
+          "text": "Shri Ram Jaya Ram Jay Jay Ram",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_434_92bfu",
+              "position": 0,
+              "name": "A#",
+              "pianoNotes": "A#F",
+              "inversion": 0
+            },
+            {
+              "id": "id_435_cfp3w",
+              "position": 19,
+              "name": "F",
+              "pianoNotes": "CF",
+              "inversion": 1
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_439_ebe3g",
+          "type": "lyric",
+          "text": "Shri Ram Jaya Ram Jay Jay Ram",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_437_lcga9",
+              "position": 0,
+              "name": "G#",
+              "pianoNotes": "G#D#",
+              "inversion": 0
+            },
+            {
+              "id": "id_438_td3st",
+              "position": 19,
+              "name": "D#",
+              "pianoNotes": "BD#",
+              "inversion": 1
+            }
+          ],
+          "melody": "",
+          "formats": []
         }
       ]
     }
