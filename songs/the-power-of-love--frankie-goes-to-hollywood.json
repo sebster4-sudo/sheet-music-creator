@@ -3,7 +3,7 @@
   "artist": "Frankie Goes to Hollywood",
   "capoInfo": "",
   "capo": 7,
-  "showCapoInfo": false,
+  "showCapoInfo": true,
   "chordDisplayMode": "piano",
   "showPianoNotes": false,
   "showChordLegend": true,
@@ -1101,5 +1101,5 @@
   ],
   "textSize": 18,
   "chordSize": 18,
-  "lineGap": 1.7
+  "lineGap": 1.4
 }
