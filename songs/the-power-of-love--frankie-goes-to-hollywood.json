@@ -34,19 +34,19 @@
   ],
   "sections": [
     {
-      "id": "id_2249_l5eqg",
+      "id": "id_4588_qkkhq",
       "label": "Verse",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2225_psl6i",
+          "id": "id_4564_t6ofd",
           "type": "lyric",
           "text": "I'll protect you from the hooded claw",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2224_bx9lq",
+              "id": "id_4563_nnotl",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -57,14 +57,14 @@
           "formats": []
         },
         {
-          "id": "id_2227_xfy5t",
+          "id": "id_4566_garzs",
           "type": "lyric",
           "text": "Keep the vampires from your door",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2226_hb4a0",
+              "id": "id_4565_fr431",
               "position": 0,
               "name": "C",
               "pianoNotes": "CEG",
@@ -75,28 +75,28 @@
           "formats": []
         },
         {
-          "id": "id_2231_wpb6k",
+          "id": "id_4570_l35q1",
           "type": "lyric",
           "text": "aye   ay   ye    ay   ye   aye      feels like fire",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2228_cfg1h",
+              "id": "id_4567_bnu9f",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2229_g6fou",
+              "id": "id_4568_kxy2k",
               "position": 32,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2230_vypht",
+              "id": "id_4569_pbqur",
               "position": 47,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -107,14 +107,14 @@
           "formats": []
         },
         {
-          "id": "id_2233_t2ni5",
+          "id": "id_4572_ovano",
           "type": "lyric",
           "text": "I'm so in love with you",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2232_zxhxp",
+              "id": "id_4571_095vq",
               "position": 20,
               "name": "C",
               "pianoNotes": "CEG",
@@ -125,21 +125,21 @@
           "formats": []
         },
         {
-          "id": "id_2236_62js9",
+          "id": "id_4575_lvuck",
           "type": "lyric",
           "text": "Dreams are like angels, they keep bad at bay (bad at bay)",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2234_1cy5c",
+              "id": "id_4573_iwb65",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2235_ep7hu",
+              "id": "id_4574_saj0g",
               "position": 29,
               "name": "C",
               "pianoNotes": "CEG",
@@ -150,21 +150,21 @@
           "formats": []
         },
         {
-          "id": "id_2239_kpuys",
+          "id": "id_4578_jcvbe",
           "type": "lyric",
           "text": "Love is the light scaring darkness a away ye aaaa ay yay",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2237_97ivm",
+              "id": "id_4576_5d6t3",
               "position": 0,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2238_1ll76",
+              "id": "id_4577_9r7ra",
               "position": 26,
               "name": "C",
               "pianoNotes": "CEG",
@@ -175,28 +175,28 @@
           "formats": []
         },
         {
-          "id": "id_2243_4fa2u",
+          "id": "id_4582_8oqum",
           "type": "lyric",
           "text": "  I'm so in love with you, purge the soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2240_mp0vc",
+              "id": "id_4579_rbkun",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2241_st2nn",
+              "id": "id_4580_36sfv",
               "position": 21,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2242_mcq9m",
+              "id": "id_4581_y2ln2",
               "position": 41,
               "name": "Hm",
               "pianoNotes": "HDF#",
@@ -207,35 +207,35 @@
           "formats": []
         },
         {
-          "id": "id_2248_kowne",
+          "id": "id_4587_h2cu5",
           "type": "lyric",
           "text": " Make love yooouurrr  gooooaal",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2244_5bt3l",
+              "id": "id_4583_82n5x",
               "position": 1,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2245_4oyc3",
+              "id": "id_4584_lzsyh",
               "position": 6,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2246_47o5x",
+              "id": "id_4585_vf8f7",
               "position": 11,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2247_bowxl",
+              "id": "id_4586_mwwxm",
               "position": 29,
               "name": "D",
               "pianoNotes": "DF#A",
@@ -248,54 +248,54 @@
       ]
     },
     {
-      "id": "id_2264_pnlu6",
+      "id": "id_4603_52gjl",
       "label": "Chorus",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2256_be9hv",
+          "id": "id_4595_obeso",
           "type": "lyric",
           "text": "  The power of love a force from above cleaning my soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2250_y987d",
+              "id": "id_4589_q20zl",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2251_weone",
+              "id": "id_4590_5u2n2",
               "position": 15,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2252_j1k6l",
+              "id": "id_4591_pxrqa",
               "position": 35,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2253_oye9e",
+              "id": "id_4592_izkdz",
               "position": 52,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2254_lksuq",
+              "id": "id_4593_xogim",
               "position": 56,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
             },
             {
-              "id": "id_2255_2lhy4",
+              "id": "id_4594_fddbs",
               "position": 59,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -306,21 +306,21 @@
           "formats": []
         },
         {
-          "id": "id_2259_atvcu",
+          "id": "id_4598_3ihbo",
           "type": "lyric",
           "text": "Flame on burn desire, love with tongues of fire purge the soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2257_k4of6",
+              "id": "id_4596_qqu2z",
               "position": 17,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2258_eqs59",
+              "id": "id_4597_92yp5",
               "position": 44,
               "name": "D",
               "pianoNotes": "DF#A",
@@ -331,28 +331,28 @@
           "formats": []
         },
         {
-          "id": "id_2263_2jmky",
+          "id": "id_4602_cnndn",
           "type": "lyric",
           "text": " Make  love       yoooouuurr gooooaal",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2260_1zx5u",
+              "id": "id_4599_0qd4x",
               "position": 2,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2261_1g19d",
+              "id": "id_4600_v5ie8",
               "position": 8,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2262_k0qlb",
+              "id": "id_4601_t3t0y",
               "position": 30,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -365,40 +365,40 @@
       ]
     },
     {
-      "id": "id_2270_ulele",
+      "id": "id_4609_g9v03",
       "label": "Break",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2269_ynre9",
+          "id": "id_4608_igf98",
           "type": "lyric",
           "text": "",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2265_t79t9",
+              "id": "id_4604_ql8cg",
               "position": 0,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
             },
             {
-              "id": "id_2266_i5mun",
+              "id": "id_4605_a7nmg",
               "position": 7,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2267_sn1kp",
+              "id": "id_4606_r7m2t",
               "position": 15,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
             },
             {
-              "id": "id_2268_q1oac",
+              "id": "id_4607_qof7y",
               "position": 22,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -411,12 +411,12 @@
       ]
     },
     {
-      "id": "id_2271_1p482",
+      "id": "id_4610_u5znk",
       "label": "",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2272_y0nru",
+          "id": "id_4611_1noxm",
           "type": "empty",
           "text": "",
           "repeat": "",
@@ -427,26 +427,26 @@
       ]
     },
     {
-      "id": "id_2292_m6plg",
+      "id": "id_4632_szje3",
       "label": "Verse",
       "pageBreakBefore": true,
       "lines": [
         {
-          "id": "id_2275_e9nhf",
+          "id": "id_4614_naxce",
           "type": "lyric",
           "text": "I'll protect you from the hooded claw",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2273_afqw3",
+              "id": "id_4612_duw0h",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2274_ybnn0",
+              "id": "id_4613_oglq9",
               "position": 26,
               "name": "C",
               "pianoNotes": "CEG",
@@ -457,14 +457,14 @@
           "formats": []
         },
         {
-          "id": "id_2277_32xnp",
+          "id": "id_4616_ktrgm",
           "type": "lyric",
           "text": "Keep the vampires from your door",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2276_cdla8",
+              "id": "id_4615_mtg2q",
               "position": 28,
               "name": "Hm",
               "pianoNotes": "HDF#",
@@ -475,14 +475,14 @@
           "formats": []
         },
         {
-          "id": "id_2279_zsncb",
+          "id": "id_4618_1fc9u",
           "type": "lyric",
           "text": "When the chips are down I'll be around",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2278_eofo5",
+              "id": "id_4617_0djw1",
               "position": 29,
               "name": "C",
               "pianoNotes": "CEG",
@@ -493,14 +493,14 @@
           "formats": []
         },
         {
-          "id": "id_2281_knsuk",
+          "id": "id_4620_vhpq7",
           "type": "lyric",
           "text": "With my undying death defying love for you",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2280_yl5ne",
+              "id": "id_4619_w67j9",
               "position": 16,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -511,21 +511,21 @@
           "formats": []
         },
         {
-          "id": "id_2284_916ql",
+          "id": "id_4623_5k1bp",
           "type": "lyric",
           "text": "Envy will hurt itself let yourself be beautiful",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2282_ryshn",
+              "id": "id_4621_crv5d",
               "position": 0,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2283_3om94",
+              "id": "id_4622_fbgrb",
               "position": 22,
               "name": "Hm",
               "pianoNotes": "HDF#",
@@ -536,21 +536,21 @@
           "formats": []
         },
         {
-          "id": "id_2287_u38m8",
+          "id": "id_4626_psu3y",
           "type": "lyric",
           "text": "Sparkling like flowers and pearls and pretty girls",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2285_9ot2w",
+              "id": "id_4624_32jmg",
               "position": 0,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2286_8r41u",
+              "id": "id_4625_fdnf4",
               "position": 38,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -561,31 +561,38 @@
           "formats": []
         },
         {
-          "id": "id_2291_vgh4j",
+          "id": "id_4631_8maoa",
           "type": "lyric",
           "text": "Love is like an energy, rushing in rushing inside of me hey yeah",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2288_qeh36",
+              "id": "id_4627_gqie5",
               "position": 20,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2289_8ufv3",
+              "id": "id_4628_082s8",
               "position": 45,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2290_ryod6",
+              "id": "id_4629_da3m5",
               "position": 61,
               "name": "C",
               "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_4630_6hfok",
+              "position": 64,
+              "name": "D",
+              "pianoNotes": "DF#A",
               "inversion": 0
             }
           ],
@@ -595,54 +602,54 @@
       ]
     },
     {
-      "id": "id_2308_kurzb",
+      "id": "id_4648_bl8pp",
       "label": "Chorus",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2299_jwsq1",
+          "id": "id_4639_tum01",
           "type": "lyric",
           "text": "  The power of love a force from above cleaning my soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2293_yiwbp",
+              "id": "id_4633_51ugo",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2294_l9k4u",
+              "id": "id_4634_yachw",
               "position": 15,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2295_7oaag",
+              "id": "id_4635_23n8j",
               "position": 33,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2296_o2f1g",
+              "id": "id_4636_678l9",
               "position": 51,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2297_apqom",
+              "id": "id_4637_z3774",
               "position": 58,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
             },
             {
-              "id": "id_2298_pr1p2",
+              "id": "id_4638_2of7t",
               "position": 63,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -653,28 +660,28 @@
           "formats": []
         },
         {
-          "id": "id_2303_34i7a",
+          "id": "id_4643_ih42q",
           "type": "lyric",
           "text": "Flame on burn desire, love with tongues of fire purge the soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2300_r6vie",
+              "id": "id_4640_6ysds",
               "position": 6,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
             },
             {
-              "id": "id_2301_djtkx",
+              "id": "id_4641_xrndq",
               "position": 16,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2302_vcwq7",
+              "id": "id_4642_iz7mx",
               "position": 43,
               "name": "D",
               "pianoNotes": "DF#A",
@@ -685,28 +692,28 @@
           "formats": []
         },
         {
-          "id": "id_2307_07gck",
+          "id": "id_4647_56f51",
           "type": "lyric",
           "text": " Make  love       yoooouuurr gooooaal",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2304_wdz6o",
+              "id": "id_4644_rs1jf",
               "position": 2,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2305_2433o",
+              "id": "id_4645_v8gkw",
               "position": 8,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2306_ulki4",
+              "id": "id_4646_6t6zs",
               "position": 30,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -719,19 +726,19 @@
       ]
     },
     {
-      "id": "id_2311_k0kdz",
+      "id": "id_4651_nnbji",
       "label": "Break",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2310_ova6g",
+          "id": "id_4650_kybh1",
           "type": "lyric",
           "text": "",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2309_wh3yg",
+              "id": "id_4649_ujv53",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -744,29 +751,29 @@
       ]
     },
     {
-      "id": "id_2326_gfqkv",
+      "id": "id_4667_oztxl",
       "label": "Bridge",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2314_ii391",
+          "id": "id_4654_z6a2g",
           "type": "lyric",
           "text": "This time we go sublime, lovers entwined divine, divine",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2312_vnush",
+              "id": "id_4652_eiqg6",
               "position": 0,
-              "name": "Cmaj7",
-              "pianoNotes": "CEGH",
+              "name": "C",
+              "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2313_s6fpg",
+              "id": "id_4653_aba7y",
               "position": 25,
-              "name": "Hm7",
-              "pianoNotes": "HDF#A",
+              "name": "Hm",
+              "pianoNotes": "HDF#",
               "inversion": 0
             }
           ],
@@ -774,21 +781,21 @@
           "formats": []
         },
         {
-          "id": "id_2317_fll88",
+          "id": "id_4657_uftm7",
           "type": "lyric",
           "text": "Love is danger, love is pleasure, love is pure the only treasure",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2315_ul58r",
+              "id": "id_4655_fvlqv",
               "position": 8,
-              "name": "Am7",
-              "pianoNotes": "ACEG",
-              "inversion": 0
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
             },
             {
-              "id": "id_2316_c7aqs",
+              "id": "id_4656_zo76g",
               "position": 34,
               "name": "Hm",
               "pianoNotes": "HDF#",
@@ -799,28 +806,28 @@
           "formats": []
         },
         {
-          "id": "id_2321_lwb9i",
+          "id": "id_4661_d6me7",
           "type": "lyric",
           "text": "  I'm so in love with you, purge the soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2318_0dk3w",
+              "id": "id_4658_pao68",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2319_xh19u",
-              "position": 12,
+              "id": "id_4659_um3no",
+              "position": 23,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2320_h8a4s",
+              "id": "id_4660_pr9dq",
               "position": 42,
               "name": "Hm",
               "pianoNotes": "HDF#",
@@ -831,31 +838,38 @@
           "formats": []
         },
         {
-          "id": "id_2325_ky03h",
+          "id": "id_4666_7yiz1",
           "type": "lyric",
           "text": " Make love  yooourrr goooaal",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2322_pgqqy",
+              "id": "id_4662_18zn2",
               "position": 1,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2323_7vr33",
+              "id": "id_4663_smd1n",
               "position": 6,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2324_5no3b",
+              "id": "id_4664_umo81",
               "position": 12,
               "name": "C",
               "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_4665_8twgu",
+              "position": 29,
+              "name": "D",
+              "pianoNotes": "DF#A",
               "inversion": 0
             }
           ],
@@ -865,41 +879,41 @@
       ]
     },
     {
-      "id": "id_2346_mr0r6",
+      "id": "id_4688_iuklj",
       "label": "Ending",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2331_k6z63",
+          "id": "id_4672_hhfo8",
           "type": "lyric",
           "text": "  The power of love a force from above, cleaning my soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2327_2hxbi",
+              "id": "id_4668_un75v",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2328_q4trv",
+              "id": "id_4669_oeolz",
               "position": 15,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2329_achac",
-              "position": 33,
+              "id": "id_4670_8u87j",
+              "position": 35,
               "name": "Hm",
               "pianoNotes": "HDF#",
               "inversion": 0
             },
             {
-              "id": "id_2330_qh6ad",
-              "position": 52,
+              "id": "id_4671_mh5d7",
+              "position": 53,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
@@ -909,38 +923,45 @@
           "formats": []
         },
         {
-          "id": "id_2336_amca9",
+          "id": "id_4678_u5vtw",
           "type": "lyric",
           "text": "  The power of love a force from above a skyscraping do--ove",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2332_ao3yy",
+              "id": "id_4673_4jsrj",
               "position": 0,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
             },
             {
-              "id": "id_2333_edlhv",
+              "id": "id_4674_jab7y",
               "position": 15,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2334_n7bmr",
-              "position": 33,
+              "id": "id_4675_1496r",
+              "position": 35,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
             },
             {
-              "id": "id_2335_qgtt0",
+              "id": "id_4676_qitrl",
               "position": 55,
               "name": "C",
               "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_4677_4y35a",
+              "position": 61,
+              "name": "D",
+              "pianoNotes": "DF#A",
               "inversion": 0
             }
           ],
@@ -948,29 +969,29 @@
           "formats": []
         },
         {
-          "id": "id_2340_x0ks9",
+          "id": "id_4682_eeeyz",
           "type": "lyric",
           "text": "  Flame on burn desire, love with tongues of fire, purge the soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2337_wp7m6",
+              "id": "id_4679_lke18",
               "position": 0,
-              "name": "D",
-              "pianoNotes": "DF#A",
-              "inversion": 0
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
             },
             {
-              "id": "id_2338_mctau",
-              "position": 18,
+              "id": "id_4680_gfsq1",
+              "position": 19,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2339_u3ovo",
-              "position": 45,
+              "id": "id_4681_x4atx",
+              "position": 46,
               "name": "D",
               "pianoNotes": "DF#A",
               "inversion": 0
@@ -980,35 +1001,35 @@
           "formats": []
         },
         {
-          "id": "id_2345_2eduu",
+          "id": "id_4687_b1n4k",
           "type": "lyric",
           "text": " Make love       yooooouuurr gooooaal",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2341_nvkso",
+              "id": "id_4683_zw36t",
               "position": 2,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2342_2z04d",
+              "id": "id_4684_jn8ua",
               "position": 7,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2343_mzuny",
+              "id": "id_4685_wh4z5",
               "position": 17,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_2344_ewzxb",
+              "id": "id_4686_7futf",
               "position": 30,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -1021,26 +1042,26 @@
       ]
     },
     {
-      "id": "id_2352_is224",
+      "id": "id_4695_epezp",
       "label": "Ending",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_2349_xjot3",
+          "id": "id_4691_h7ys8",
           "type": "lyric",
           "text": "I'll protect you from the hooded claw",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2347_elzie",
+              "id": "id_4689_idqtj",
               "position": 0,
               "name": "Em",
               "pianoNotes": "HEG",
               "inversion": 2
             },
             {
-              "id": "id_2348_ln7m1",
+              "id": "id_4690_ob2sd",
               "position": 26,
               "name": "Em",
               "pianoNotes": "HEG",
@@ -1051,18 +1072,25 @@
           "formats": []
         },
         {
-          "id": "id_2351_ymmxy",
+          "id": "id_4694_evb9n",
           "type": "lyric",
-          "text": "Keep the vampires from your door",
+          "text": "  Keep the vampires from your door",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_2350_2qvis",
+              "id": "id_4692_jnhzy",
               "position": 0,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
+            },
+            {
+              "id": "id_4693_xlj7r",
+              "position": 35,
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
             }
           ],
           "melody": "",
