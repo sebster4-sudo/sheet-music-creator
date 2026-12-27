@@ -1,8 +1,8 @@
 {
   "title": "Atme Im Wind",
   "artist": "Marion Schreiber",
-  "capoInfo": "",
-  "capo": 0,
+  "capoInfo": "Capo 5: Em - D - C - Em - G - D | Am - Em - C - D - Em",
+  "capo": 5,
   "showCapoInfo": true,
   "chordDisplayMode": "piano",
   "showPianoNotes": true,
