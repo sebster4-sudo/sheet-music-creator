@@ -4,7 +4,7 @@
   "capoInfo": "",
   "capo": 5,
   "showCapoInfo": true,
-  "chordDisplayMode": "piano",
+  "chordDisplayMode": "guitar",
   "showPianoNotes": true,
   "showChordLegend": false,
   "notation": "sharp-de",
