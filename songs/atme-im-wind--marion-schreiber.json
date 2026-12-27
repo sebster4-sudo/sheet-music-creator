@@ -27,7 +27,12 @@
     "vignette": 42,
     "offsetX": 20
   },
-  "qrCodes": [],
+  "qrCodes": [
+    {
+      "label": "Melodie:",
+      "url": "https://www.youtube.com/watch?v=B8YC1i4c_V0&pp=ygUdQXRtZSBJbSBXaW5kIE1hcmlvbiBTY2hyZWliZXI%3D"
+    }
+  ],
   "sections": [
     {
       "id": "id_664_dw7g3",
