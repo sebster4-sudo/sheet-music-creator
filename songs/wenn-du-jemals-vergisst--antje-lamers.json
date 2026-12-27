@@ -456,7 +456,7 @@
     }
   ],
   "forcePages": 1,
-  "lineGap": 0.6,
+  "lineGap": 0.9,
   "textSize": 22,
   "chordSize": 24
 }
