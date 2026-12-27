@@ -1,0 +1,109 @@
+{
+  "title": "Twameva",
+  "artist": "Kate B",
+  "capoInfo": "",
+  "capo": 0,
+  "showCapoInfo": true,
+  "chordDisplayMode": "piano",
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "notation": "sharp-de",
+  "showSecondaryChords": false,
+  "showGuitarLine": false,
+  "layout": "single",
+  "altChordsTranspose": 0,
+  "showAltChords": false,
+  "altChordInversions": {},
+  "links": [],
+  "event": "",
+  "eventStampY": 160,
+  "description": "",
+  "image": null,
+  "qrCodes": [
+    {
+      "label": "Melodie:",
+      "url": "https://www.youtube.com/watch?v=KFLkSlc_ZT8"
+    }
+  ],
+  "sections": [
+    {
+      "id": "id_1177_inzdl",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1173_5gsd3",
+          "type": "lyric",
+          "text": "Tvameva Ma(-ha)ta Cha Pita Tvam Eva",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1169_5t74k",
+              "position": 0,
+              "name": "A#",
+              "pianoNotes": "A#DF",
+              "inversion": 0
+            },
+            {
+              "id": "id_1170_dbw1n",
+              "position": 15,
+              "name": "Dm",
+              "pianoNotes": "ADF",
+              "inversion": 2
+            },
+            {
+              "id": "id_1171_8fngv",
+              "position": 25,
+              "name": "D#",
+              "pianoNotes": "BD#G",
+              "inversion": 2
+            },
+            {
+              "id": "id_1172_hyg6p",
+              "position": 34,
+              "name": "A#",
+              "pianoNotes": "A#DF",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1174_prfbg",
+          "type": "lyric",
+          "text": "Tvameva Bandhush Cha Sakha Tvameva",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1175_tc3mv",
+          "type": "lyric",
+          "text": "Tvameva Vidya Dravinam Tvam Eva",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1176_2p45u",
+          "type": "lyric",
+          "text": "Tvameva Sarvam Mama Deva Deva",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    }
+  ],
+  "lineGap": 1.3,
+  "textSize": 34,
+  "chordSize": 34
+}
