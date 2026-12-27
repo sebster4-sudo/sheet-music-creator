@@ -164,8 +164,8 @@
               "id": "id_1082_v11o7",
               "position": 48,
               "name": "Am",
-              "pianoNotes": "ACE",
-              "inversion": 0
+              "pianoNotes": "CEA",
+              "inversion": 1
             }
           ],
           "melody": "",
@@ -210,8 +210,8 @@
               "id": "id_1088_ae3zi",
               "position": 44,
               "name": "Am",
-              "pianoNotes": "ACE",
-              "inversion": 0
+              "pianoNotes": "CEA",
+              "inversion": 1
             }
           ],
           "melody": "",
