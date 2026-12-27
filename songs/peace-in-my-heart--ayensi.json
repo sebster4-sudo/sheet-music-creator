@@ -36,40 +36,40 @@
   ],
   "sections": [
     {
-      "id": "id_463_yn7cj",
+      "id": "id_1078_4be3u",
       "label": "Strophe 1",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_456_tpt31",
+          "id": "id_1071_9j09h",
           "type": "lyric",
           "text": "Die Erde, sie trägt dich, der Himmel beschützt dich,",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_452_0tjue",
+              "id": "id_1067_neo21",
               "position": 4,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_453_yaqoy",
+              "id": "id_1068_ginqp",
               "position": 16,
               "name": "G",
               "pianoNotes": "DGH",
               "inversion": 2
             },
             {
-              "id": "id_454_tw04s",
+              "id": "id_1069_hlmw0",
               "position": 31,
               "name": "Dm",
               "pianoNotes": "DFA",
               "inversion": 0
             },
             {
-              "id": "id_455_jtupx",
+              "id": "id_1070_rak86",
               "position": 42,
               "name": "C",
               "pianoNotes": "CEG",
@@ -80,42 +80,42 @@
           "formats": []
         },
         {
-          "id": "id_462_l5ccs",
+          "id": "id_1077_t8ftk",
           "type": "lyric",
           "text": "und tief in dir drin ist wo Frieden beginnt.",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_457_fvlf9",
+              "id": "id_1072_buqxf",
               "position": 5,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_458_j6ags",
+              "id": "id_1073_f24ig",
               "position": 18,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_459_cnrv8",
+              "id": "id_1074_toloh",
               "position": 30,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_460_m9drj",
+              "id": "id_1075_gxc66",
               "position": 33,
               "name": "G",
               "pianoNotes": "DGH",
               "inversion": 2
             },
             {
-              "id": "id_461_fv3mg",
+              "id": "id_1076_7ionz",
               "position": 39,
               "name": "C",
               "pianoNotes": "CEG",
@@ -128,41 +128,41 @@
       ]
     },
     {
-      "id": "id_479_q1u6v",
+      "id": "id_1094_gabqs",
       "label": "Refrain",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_468_dtt3n",
+          "id": "id_1083_mtpia",
           "type": "lyric",
           "text": "There is peace in my heart, there is light in my soul",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_464_y3xcp",
+              "id": "id_1079_5n123",
               "position": 10,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_465_d5t3b",
-              "position": 19,
+              "id": "id_1080_njcbv",
+              "position": 22,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_466_f00yw",
+              "id": "id_1081_319pw",
               "position": 38,
               "name": "G",
               "pianoNotes": "DGH",
               "inversion": 2
             },
             {
-              "id": "id_467_i0kob",
-              "position": 50,
+              "id": "id_1082_v11o7",
+              "position": 48,
               "name": "Am",
               "pianoNotes": "ACE",
               "inversion": 0
@@ -172,43 +172,43 @@
           "formats": []
         },
         {
-          "id": "id_474_b4tdz",
+          "id": "id_1089_h5d6s",
           "type": "lyric",
           "text": "My feet deeply grounded, may I always choose love",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_469_jgz26",
+              "id": "id_1084_kgqne",
               "position": 4,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_470_28qad",
+              "id": "id_1085_qjcmj",
               "position": 17,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_471_89ccl",
-              "position": 29,
+              "id": "id_1086_9eb9v",
+              "position": 31,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_472_v2870",
+              "id": "id_1087_mhv7m",
               "position": 34,
               "name": "G",
               "pianoNotes": "DGH",
               "inversion": 2
             },
             {
-              "id": "id_473_ioud4",
-              "position": 46,
+              "id": "id_1088_ae3zi",
+              "position": 44,
               "name": "Am",
               "pianoNotes": "ACE",
               "inversion": 0
@@ -218,29 +218,29 @@
           "formats": []
         },
         {
-          "id": "id_478_xn7v0",
+          "id": "id_1093_9c8tx",
           "type": "lyric",
           "text": "May I always choose love.",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_475_6qb2c",
+              "id": "id_1090_usj8e",
               "position": 6,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_476_fz896",
+              "id": "id_1091_fj9uf",
               "position": 9,
               "name": "G",
               "pianoNotes": "DGH",
               "inversion": 2
             },
             {
-              "id": "id_477_22k0f",
-              "position": 21,
+              "id": "id_1092_99f83",
+              "position": 19,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
@@ -252,40 +252,40 @@
       ]
     },
     {
-      "id": "id_492_8tqez",
+      "id": "id_1107_lv3d5",
       "label": "Strophe 2",
       "pageBreakBefore": false,
       "lines": [
         {
-          "id": "id_484_dy48t",
+          "id": "id_1099_2hq7y",
           "type": "lyric",
           "text": "Hab Mut in der Seele, du kannst so viel bewegen,",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_480_hsdpb",
-              "position": 1,
+              "id": "id_1095_c2yc6",
+              "position": 5,
               "name": "C",
               "pianoNotes": "CEG",
               "inversion": 0
             },
             {
-              "id": "id_481_uloxb",
+              "id": "id_1096_bw47i",
               "position": 16,
               "name": "G",
               "pianoNotes": "DGH",
               "inversion": 2
             },
             {
-              "id": "id_482_nemwk",
+              "id": "id_1097_p5u4b",
               "position": 33,
               "name": "Dm",
               "pianoNotes": "DFA",
               "inversion": 0
             },
             {
-              "id": "id_483_3yfnp",
+              "id": "id_1098_zc13u",
               "position": 43,
               "name": "C",
               "pianoNotes": "CEG",
@@ -296,21 +296,21 @@
           "formats": []
         },
         {
-          "id": "id_487_4ligl",
+          "id": "id_1102_8evzw",
           "type": "lyric",
           "text": "Aus dem kleinsten Samenkorn",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_485_sar35",
+              "id": "id_1100_gz6zw",
               "position": 10,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_486_z6vji",
+              "id": "id_1101_6yxl1",
               "position": 24,
               "name": "C",
               "pianoNotes": "CEG",
@@ -321,28 +321,28 @@
           "formats": []
         },
         {
-          "id": "id_491_bsdpn",
+          "id": "id_1106_tqjgp",
           "type": "lyric",
           "text": "Wird neues Leben geboren.",
           "repeat": "",
           "bold": false,
           "chords": [
             {
-              "id": "id_488_pnnzu",
-              "position": 12,
+              "id": "id_1103_u4pwh",
+              "position": 6,
               "name": "F",
               "pianoNotes": "CFA",
               "inversion": 2
             },
             {
-              "id": "id_489_exn17",
-              "position": 14,
+              "id": "id_1104_yceo1",
+              "position": 12,
               "name": "G",
               "pianoNotes": "DGH",
               "inversion": 2
             },
             {
-              "id": "id_490_4quu4",
+              "id": "id_1105_h6koq",
               "position": 20,
               "name": "C",
               "pianoNotes": "CEG",
