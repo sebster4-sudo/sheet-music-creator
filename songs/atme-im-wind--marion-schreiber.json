@@ -1,0 +1,175 @@
+{
+  "title": "Atme Im Wind",
+  "artist": "Marion Schreiber",
+  "capoInfo": "",
+  "capo": 0,
+  "showCapoInfo": true,
+  "chordDisplayMode": "piano",
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "notation": "sharp-de",
+  "showSecondaryChords": false,
+  "showGuitarLine": false,
+  "layout": "single",
+  "altChordsTranspose": 0,
+  "showAltChords": false,
+  "altChordInversions": {},
+  "links": [],
+  "event": "",
+  "eventStampY": 160,
+  "description": "",
+  "image": null,
+  "qrCodes": [],
+  "sections": [
+    {
+      "id": "id_577_5zvqr",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_561_b6rws",
+          "type": "lyric",
+          "text": "Atme im Wind",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_560_zrnf2",
+              "position": 9,
+              "name": "Am",
+              "pianoNotes": "ACE",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_563_5iwiu",
+          "type": "lyric",
+          "text": "Die Weite des Himmels",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_562_jr25y",
+              "position": 15,
+              "name": "G",
+              "pianoNotes": "GHD",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_566_4t089",
+          "type": "lyric",
+          "text": "Tanze im Feuer",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_564_l3d9t",
+              "position": 1,
+              "name": "F",
+              "pianoNotes": "FAC",
+              "inversion": 0
+            },
+            {
+              "id": "id_565_wbmks",
+              "position": 10,
+              "name": "Am",
+              "pianoNotes": "ACE",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_569_5q3lc",
+          "type": "lyric",
+          "text": "Das Wunder des Le-he-bens",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_567_lg4ey",
+              "position": 16,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_568_6ub2d",
+              "position": 22,
+              "name": "G",
+              "pianoNotes": "GHD",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_572_npii7",
+          "type": "lyric",
+          "text": "Fließe, mit dem Wasser in die Tiefe deiner Träume",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_570_2vwvo",
+              "position": 2,
+              "name": "Dm",
+              "pianoNotes": "DFA",
+              "inversion": 0
+            },
+            {
+              "id": "id_571_k0k7m",
+              "position": 31,
+              "name": "Am",
+              "pianoNotes": "ACE",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_576_ghtl0",
+          "type": "lyric",
+          "text": "Wachse in die Erde...       Zur Quelle deiner Kraft",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_573_c6rni",
+              "position": 1,
+              "name": "F",
+              "pianoNotes": "FAC",
+              "inversion": 0
+            },
+            {
+              "id": "id_574_njbhs",
+              "position": 14,
+              "name": "G",
+              "pianoNotes": "GHD",
+              "inversion": 0
+            },
+            {
+              "id": "id_575_fdi5n",
+              "position": 48,
+              "name": "Am",
+              "pianoNotes": "ACE",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    }
+  ]
+}
