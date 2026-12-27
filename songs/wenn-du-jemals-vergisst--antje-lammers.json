@@ -1,0 +1,412 @@
+{
+  "title": "Wenn Du Jemals Vergisst",
+  "artist": "Antje Lammers",
+  "capoInfo": "",
+  "capo": 0,
+  "showCapoInfo": true,
+  "chordDisplayMode": "piano",
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "notation": "sharp-de",
+  "showSecondaryChords": false,
+  "showGuitarLine": false,
+  "layout": "two-column",
+  "altChordsTranspose": 0,
+  "showAltChords": false,
+  "altChordInversions": {},
+  "links": [],
+  "event": "",
+  "eventStampY": 160,
+  "description": "",
+  "image": null,
+  "qrCodes": [],
+  "sections": [
+    {
+      "id": "id_1395_1c8zt",
+      "label": "Verse",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1386_wozu8",
+          "type": "lyric",
+          "text": "Wenn du jemals vergisst, wenn du jemals vergisst",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1385_5ecuw",
+              "position": 0,
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1389_hioh2",
+          "type": "lyric",
+          "text": "Wie schön du bist, wie schön du bist",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1387_qso5x",
+              "position": 4,
+              "name": "D",
+              "pianoNotes": "ADF#",
+              "inversion": 2
+            },
+            {
+              "id": "id_1388_yjux1",
+              "position": 25,
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1391_gbrbm",
+          "type": "lyric",
+          "text": "Wenn du jemals vergisst, wenn du jemals vergisst",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1390_sixvt",
+              "position": 0,
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1394_3feab",
+          "type": "lyric",
+          "text": "Wie schön du bist, wie schön du bist",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1392_5qfdi",
+              "position": 4,
+              "name": "D",
+              "pianoNotes": "ADF#",
+              "inversion": 2
+            },
+            {
+              "id": "id_1393_v1mzh",
+              "position": 23,
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1396_9berr",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1397_uxoir",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1408_3x59m",
+      "label": "Chorus",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1400_8t459",
+          "type": "lyric",
+          "text": "Ja dann kommt zu mir und ich erinner' dich",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1398_tzbe0",
+              "position": 8,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_1399_7in7b",
+              "position": 29,
+              "name": "D",
+              "pianoNotes": "ADF#",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1402_ep3dc",
+          "type": "lyric",
+          "text": "Ich erinner' dich daran wie schön du bist",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1401_wo8f5",
+              "position": 37,
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1405_ijrnb",
+          "type": "lyric",
+          "text": "Ja dann kommt zu mir und ich erinner' dich",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1403_l4gmw",
+              "position": 8,
+              "name": "G",
+              "pianoNotes": "HDG",
+              "inversion": 1
+            },
+            {
+              "id": "id_1404_hbz4y",
+              "position": 29,
+              "name": "D",
+              "pianoNotes": "ADF#",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_1407_y3n16",
+          "type": "lyric",
+          "text": "Ich erinner' dich daran wie schön du bist",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_1406_nhsra",
+              "position": 37,
+              "name": "Em",
+              "pianoNotes": "HEG",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1409_pllb8",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1410_5dxip",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1411_2i0o9",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1412_s6vl0",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1413_td14q",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1414_pulgz",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1415_74luv",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1416_i8dg1",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1417_g70vz",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1418_xl0tq",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1419_m86c7",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1420_204ld",
+          "type": "empty",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1422_n8u2s",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1421_g7vpj",
+          "type": "lyric",
+          "text": "...wie stark du bist...",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1424_08tg3",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1423_gl43d",
+          "type": "lyric",
+          "text": "...wie sanft du bist...",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1426_ptj1f",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1425_q7dh6",
+          "type": "lyric",
+          "text": "...dass du Liebe bist...",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1428_4d0sd",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1427_e1s13",
+          "type": "lyric",
+          "text": "...dass du Freunde bist...",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_1430_qm6r8",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_1429_3aucw",
+          "type": "lyric",
+          "text": "...dass wir eins sind...",
+          "repeat": "",
+          "bold": false,
+          "chords": [],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    }
+  ],
+  "forcePages": 1,
+  "lineGap": 0.6,
+  "textSize": 22,
+  "chordSize": 22
+}
