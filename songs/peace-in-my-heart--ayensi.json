@@ -4,7 +4,7 @@
   "capoInfo": "",
   "capo": 5,
   "showCapoInfo": true,
-  "chordDisplayMode": "guitar",
+  "chordDisplayMode": "piano",
   "showPianoNotes": true,
   "showChordLegend": false,
   "notation": "sharp-de",
@@ -24,7 +24,7 @@
     "brightness": 111,
     "grayscale": true,
     "sideOffsetY": 100,
-    "offsetY": 9,
+    "offsetY": 10,
     "offsetX": 26,
     "vignette": 31
   },
@@ -355,7 +355,7 @@
       ]
     }
   ],
-  "lineGap": 0.3,
+  "lineGap": 0.1,
   "chordSize": 26,
   "textSize": 26,
   "event": "Singkreisleiter Weiterbildung 2026",
