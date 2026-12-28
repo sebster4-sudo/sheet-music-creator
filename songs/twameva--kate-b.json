@@ -210,7 +210,7 @@
       ]
     }
   ],
-  "lineGap": 1,
+  "lineGap": 0.9,
   "textSize": 34,
   "chordSize": 34,
   "forcePages": 1
