@@ -1,0 +1,1090 @@
+{
+  "title": "Your Love Is My Love",
+  "artist": "Whitney Houston",
+  "capoInfo": "",
+  "capo": 0,
+  "showCapoInfo": true,
+  "chordDisplayMode": "piano",
+  "showPianoNotes": true,
+  "showChordLegend": false,
+  "notation": "sharp-de",
+  "showSecondaryChords": false,
+  "showGuitarLine": false,
+  "layout": "two-column",
+  "altChordsTranspose": 0,
+  "showAltChords": false,
+  "altChordInversions": {},
+  "links": [],
+  "event": "",
+  "eventStampY": 160,
+  "description": "",
+  "image": null,
+  "qrCodes": [
+    {
+      "label": "Melodie:",
+      "url": "https://www.youtube.com/watch?v=FLCSfF6wF24"
+    }
+  ],
+  "sections": [
+    {
+      "id": "id_12068_sbk9n",
+      "label": "Intro",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12067_qzk3o",
+          "type": "lyric",
+          "text": "",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12065_373v5",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12066_oiiw9",
+              "position": 17,
+              "name": "Gm",
+              "pianoNotes": "BDG",
+              "inversion": 1
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_12085_gtvgs",
+      "label": "Verse",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12072_qjzvf",
+          "type": "lyric",
+          "text": "  If tomorrow is a judgement day",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12069_v5qml",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12070_o2cmt",
+              "position": 6,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12071_dfu14",
+              "position": 25,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12076_cgsv6",
+          "type": "lyric",
+          "text": "  And I'm standin' on the front line",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12073_gux33",
+              "position": 0,
+              "name": "Dm",
+              "pianoNotes": "DFA",
+              "inversion": 0
+            },
+            {
+              "id": "id_12074_ofqo2",
+              "position": 11,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12075_utgkc",
+              "position": 28,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12081_h6arj",
+          "type": "lyric",
+          "text": "  And the Lo-o-ord ask me what I did with my life",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12077_60suh",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12078_jimwf",
+              "position": 15,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12079_cp2fw",
+              "position": 19,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12080_u2dni",
+              "position": 45,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12084_nkcqq",
+          "type": "lyric",
+          "text": "I will say I spent it with you",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12082_ssg3r",
+              "position": 7,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12083_kow7a",
+              "position": 14,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_12103_a45xm",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12089_0l83c",
+          "type": "lyric",
+          "text": "  If I wake up in World War 3",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12086_98jff",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12087_fw888",
+              "position": 8,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12088_gofxa",
+              "position": 23,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12093_rybbm",
+          "type": "lyric",
+          "text": "  I see destruction and poverty",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12090_id1md",
+              "position": 0,
+              "name": "Dm",
+              "pianoNotes": "DFA",
+              "inversion": 0
+            },
+            {
+              "id": "id_12091_uo4ez",
+              "position": 11,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12092_1de48",
+              "position": 24,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12098_ykjnk",
+          "type": "lyric",
+          "text": "  And I feel like I want to go home",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12094_zao3q",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12095_wyovc",
+              "position": 9,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12096_b99h2",
+              "position": 21,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12097_oy36u",
+              "position": 32,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12102_oki1o",
+          "type": "lyric",
+          "text": "It's okay ... if you comin' with me",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12099_vdfu6",
+              "position": 7,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12100_r4o2p",
+              "position": 11,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12101_4g7ny",
+              "position": 34,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_12116_hsz7l",
+      "label": "Chorus",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12106_6evui",
+          "type": "lyric",
+          "text": "'Cause your love is my love",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12104_i6b8o",
+              "position": 8,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12105_n92yy",
+              "position": 21,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12109_rri25",
+          "type": "lyric",
+          "text": "and my love is your love",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12107_dctff",
+              "position": 5,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12108_51d5h",
+              "position": 16,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12112_rtd68",
+          "type": "lyric",
+          "text": "  It would take an eternity to break us",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12110_o0i80",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12111_o43lm",
+              "position": 21,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12115_apegr",
+          "type": "lyric",
+          "text": "  And the chains of Amistad couldn't hold us",
+          "repeat": "2x",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12113_lvdk1",
+              "position": 0,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12114_d5oga",
+              "position": 25,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_12134_eephc",
+      "label": "Verse",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12120_heklm",
+          "type": "lyric",
+          "text": "  If I lose my fame and fortune",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12117_4he9g",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12118_2hnp3",
+              "position": 8,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12119_a1un6",
+              "position": 25,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12124_zp8ih",
+          "type": "lyric",
+          "text": "  And I'm homeless on the street",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12121_vgs75",
+              "position": 0,
+              "name": "Dm",
+              "pianoNotes": "DFA",
+              "inversion": 0
+            },
+            {
+              "id": "id_12122_paklr",
+              "position": 11,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12123_h040e",
+              "position": 28,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12129_te0nw",
+          "type": "lyric",
+          "text": "  And I'm sleepin' in Grand Central Station",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12125_bv9oo",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12126_7gtpe",
+              "position": 12,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12127_cj277",
+              "position": 27,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12128_vd3ow",
+              "position": 44,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12133_zjxf5",
+          "type": "lyric",
+          "text": "It's okay if you're sleepin' with me",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12130_ofiob",
+              "position": 5,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12131_hqbwp",
+              "position": 10,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12132_axrsg",
+              "position": 35,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_12152_cf1bk",
+      "label": "",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12138_yobax",
+          "type": "lyric",
+          "text": "  As the years they pass us by",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12135_88lo9",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12136_jsmcl",
+              "position": 10,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12137_tbvng",
+              "position": 28,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12142_1gqpj",
+          "type": "lyric",
+          "text": "  we stay young through each other's eyes",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12139_xmwpf",
+              "position": 0,
+              "name": "Dm",
+              "pianoNotes": "DFA",
+              "inversion": 0
+            },
+            {
+              "id": "id_12140_1s5uz",
+              "position": 11,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12141_58xr6",
+              "position": 38,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12147_ir982",
+          "type": "lyric",
+          "text": "  And no matter(-er-er) how old we get",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12143_xr2yz",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12144_lq5b6",
+              "position": 13,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12145_1feck",
+              "position": 28,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12146_wt10j",
+              "position": 39,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12151_i8556",
+          "type": "lyric",
+          "text": "It's okay as long as I got you babe",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12148_kmvjz",
+              "position": 7,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12149_576d2",
+              "position": 14,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            },
+            {
+              "id": "id_12150_cx3rt",
+              "position": 27,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_12165_21w9p",
+      "label": "Chorus",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12155_wrmda",
+          "type": "lyric",
+          "text": "'Cause your love is my love",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12153_fzbzn",
+              "position": 8,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12154_qxtkl",
+              "position": 21,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12158_uriip",
+          "type": "lyric",
+          "text": "and my love is your love",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12156_jrc7l",
+              "position": 5,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12157_nql5n",
+              "position": 16,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12161_8ohax",
+          "type": "lyric",
+          "text": "  It would take an eternity to break us",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12159_t4pdx",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12160_0kh3l",
+              "position": 21,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12164_t21ae",
+          "type": "lyric",
+          "text": "  And the chains of Amistad couldn't hold us",
+          "repeat": "2x",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12162_sx0wq",
+              "position": 0,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12163_c8qhp",
+              "position": 25,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    },
+    {
+      "id": "id_12182_57gxe",
+      "label": "Bridge",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12169_xozux",
+          "type": "lyric",
+          "text": "  If I should die this very day",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12166_jc61a",
+              "position": 0,
+              "name": "G#",
+              "pianoNotes": "CD#G#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12167_6d8y4",
+              "position": 15,
+              "name": "A#",
+              "pianoNotes": "DFA#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12168_1jy61",
+              "position": 29,
+              "name": "Cm",
+              "pianoNotes": "CD#G",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12173_g8d0x",
+          "type": "lyric",
+          "text": "Don't cry, cause on earth we wasn't meant to stay",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12170_4sq32",
+              "position": 8,
+              "name": "G#",
+              "pianoNotes": "CD#G#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12171_x39xn",
+              "position": 20,
+              "name": "A#",
+              "pianoNotes": "DFA#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12172_tlaeb",
+              "position": 47,
+              "name": "Cm",
+              "pianoNotes": "CD#G",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12177_d7lh4",
+          "type": "lyric",
+          "text": "  And no matter what people say",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12174_oys7z",
+              "position": 0,
+              "name": "G#",
+              "pianoNotes": "CD#G#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12175_0gvfx",
+              "position": 12,
+              "name": "A#",
+              "pianoNotes": "DFA#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12176_bc95s",
+              "position": 22,
+              "name": "Cm",
+              "pianoNotes": "CD#G",
+              "inversion": 0
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12181_ilz86",
+          "type": "lyric",
+          "text": "  I'll be waiting for you after judgement day (lang)",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12178_5chgl",
+              "position": 0,
+              "name": "G#",
+              "pianoNotes": "CD#G#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12179_946f6",
+              "position": 26,
+              "name": "A#",
+              "pianoNotes": "DFA#",
+              "inversion": 1
+            },
+            {
+              "id": "id_12180_zfdjc",
+              "position": 43,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": [
+            {
+              "start": 46,
+              "end": 52,
+              "bold": false,
+              "italic": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id_12195_5jltr",
+      "label": "Chorus",
+      "pageBreakBefore": false,
+      "lines": [
+        {
+          "id": "id_12185_9zwee",
+          "type": "lyric",
+          "text": "'Cause your love is my love",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12183_gjgmw",
+              "position": 8,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12184_72leh",
+              "position": 21,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12188_i51xu",
+          "type": "lyric",
+          "text": "and my love is your love",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12186_w4fbv",
+              "position": 5,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12187_xguqd",
+              "position": 16,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12191_xjynh",
+          "type": "lyric",
+          "text": "  It would take an eternity to break us",
+          "repeat": "",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12189_hg6dl",
+              "position": 0,
+              "name": "C",
+              "pianoNotes": "CEG",
+              "inversion": 0
+            },
+            {
+              "id": "id_12190_pqj85",
+              "position": 21,
+              "name": "G",
+              "pianoNotes": "DGH",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        },
+        {
+          "id": "id_12194_fq1fd",
+          "type": "lyric",
+          "text": "  And the chains of Amistad couldn't hold us",
+          "repeat": "4x",
+          "bold": false,
+          "chords": [
+            {
+              "id": "id_12192_5x86k",
+              "position": 0,
+              "name": "Am",
+              "pianoNotes": "CEA",
+              "inversion": 1
+            },
+            {
+              "id": "id_12193_ysb5z",
+              "position": 25,
+              "name": "F",
+              "pianoNotes": "CFA",
+              "inversion": 2
+            }
+          ],
+          "melody": "",
+          "formats": []
+        }
+      ]
+    }
+  ],
+  "lineGap": 0.9,
+  "chordSize": 24,
+  "textSize": 22,
+  "forcePages": 2
+}
